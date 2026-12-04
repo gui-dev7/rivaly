@@ -1,21 +1,33 @@
+# Dependências e builds
 node_modules/
-dist/
-.vercel/
-.claude/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+
+# Variáveis de ambiente (segredos ficam fora do Git)
 .env
 .env.*
 !.env.example
+
+# Vercel
+.vercel/
+
+# Logs e sistema
 *.log
 npm-debug.log*
-/oqueadicionar.md
 .DS_Store
 Thumbs.db
+Desktop.ini
 
-# Editores e arquivos temporarios locais
+# Editores e temporários
 .vscode/
 .idea/
+.claude/
 *.tmp
 *.swp
 .cache/
-coverage/
-Desktop.ini
+
+# Cópia temporária do código da Fase 3 usada só no teste de paridade
+tests/legacy/
