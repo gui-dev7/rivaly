@@ -109,6 +109,8 @@ Exemplo de demonstração de falha: com `ENABLE_FAULT_INJECTION=true`, abra `/jo
 | `/perfil` | Meu Passaporte: criar, DNA Gamer, nível, conquistas, biblioteca, exportar e apagar |
 | `/sobre` | O projeto, comunidade simulada, origem dos dados, mapa do site e roteiro |
 
+Slug, tag ou apelido inexistente chama `notFound()` e mostra a página 404 da marca, com `noindex`. Como existe um `loading.tsx` global, a resposta começa a ser enviada antes da verificação, e o código HTTP fica 200 (comportamento documentado do Next.js 16). As rotas da API respondem 404 de verdade.
+
 ## API
 
 Contrato: sucesso `{ data, meta }` (`meta.source`: `"rawg" | "local" | "seed"`); erro `{ error: { code, message } }` com 400, 404, 413, 415, 429, 502 ou 500. Toda entrada é validada com zod.
