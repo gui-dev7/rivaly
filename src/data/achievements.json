@@ -1,0 +1,137 @@
+[
+  {
+    "id": "first-step",
+    "name": "Primeiro Passo",
+    "rarity": "common",
+    "icon": "flag",
+    "xp": 0,
+    "description": "Criou seu Passaporte Gamer.",
+    "hint": "Crie uma conta para começar."
+  },
+  {
+    "id": "identity-found",
+    "name": "Identidade Encontrada",
+    "rarity": "uncommon",
+    "icon": "dna",
+    "xp": 0,
+    "description": "Concluiu a análise do DNA Gamer.",
+    "hint": "Responda ao questionário do DNA Gamer."
+  },
+  {
+    "id": "game-on",
+    "name": "Começou o Jogo",
+    "rarity": "common",
+    "icon": "controller",
+    "xp": 0,
+    "description": "Adicionou seu primeiro jogo à Biblioteca.",
+    "hint": "Adicione qualquer jogo à Biblioteca."
+  },
+  {
+    "id": "shelf-builder",
+    "name": "Montador de Prateleira",
+    "rarity": "uncommon",
+    "icon": "stack",
+    "xp": 0,
+    "description": "Chegou a 5 jogos na Biblioteca.",
+    "hint": "Adicione 5 jogos à Biblioteca."
+  },
+  {
+    "id": "collector",
+    "name": "Colecionador",
+    "rarity": "rare",
+    "icon": "gem",
+    "xp": 0,
+    "description": "Chegou a 10 jogos na Biblioteca.",
+    "hint": "Adicione 10 jogos à Biblioteca."
+  },
+  {
+    "id": "squad-up",
+    "name": "Formou Squad",
+    "rarity": "uncommon",
+    "icon": "users",
+    "xp": 0,
+    "description": "Fez sua primeira busca de squad.",
+    "hint": "Faça uma busca de squad."
+  },
+  {
+    "id": "perfect-match",
+    "name": "Match Perfeito",
+    "rarity": "epic",
+    "icon": "spark",
+    "xp": 0,
+    "description": "Encontrou um parceiro acima de 90% de compatibilidade.",
+    "hint": "Alcance um resultado de 90% ou mais de compatibilidade."
+  },
+  {
+    "id": "full-roster",
+    "name": "Elenco Completo",
+    "rarity": "rare",
+    "icon": "shield",
+    "xp": 0,
+    "description": "Salvou 5 parceiros na sua lista de squad.",
+    "hint": "Salve 5 jogadores pela busca de squad."
+  },
+  {
+    "id": "complete-profile",
+    "name": "Cadastro Completo",
+    "rarity": "rare",
+    "icon": "id",
+    "xp": 0,
+    "description": "Preencheu todos os campos do seu Passaporte Gamer.",
+    "hint": "Complete 100% do seu Passaporte."
+  },
+  {
+    "id": "level-5",
+    "name": "Em Ascensão",
+    "rarity": "uncommon",
+    "icon": "arrow-up",
+    "xp": 0,
+    "description": "Chegou ao nível 5.",
+    "hint": "Ganhe XP suficiente para chegar ao nível 5."
+  },
+  {
+    "id": "level-10",
+    "name": "Veterano",
+    "rarity": "epic",
+    "icon": "medal",
+    "xp": 0,
+    "description": "Chegou ao nível 10.",
+    "hint": "Ganhe XP suficiente para chegar ao nível 10."
+  },
+  {
+    "id": "well-regarded",
+    "name": "Bem Falado",
+    "rarity": "rare",
+    "icon": "heart",
+    "xp": 0,
+    "description": "Chegou a uma reputação de 80.",
+    "hint": "Construa sua reputação com atividade."
+  },
+  {
+    "id": "recruit",
+    "name": "Recruta",
+    "rarity": "uncommon",
+    "icon": "shield",
+    "xp": 0,
+    "description": "Entrou em um clã.",
+    "hint": "Entre em um clã aberto, seja aceito numa candidatura ou aceite um convite."
+  },
+  {
+    "id": "arena-first-win",
+    "name": "Primeira Vitória na Arena",
+    "rarity": "uncommon",
+    "icon": "trophy",
+    "xp": 0,
+    "description": "Venceu uma partida de Arena.",
+    "hint": "Vença um duelo, uma partida de squad ou um Clã vs Clã."
+  },
+  {
+    "id": "arena-legend",
+    "name": "Lenda da Arena",
+    "rarity": "legendary",
+    "icon": "crown",
+    "xp": 0,
+    "description": "Chegou ao tier Lenda na Arena (1.700 de rating).",
+    "hint": "Alcance 1.700 de rating na Arena."
+  }
+]

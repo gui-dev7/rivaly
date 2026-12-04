@@ -1,0 +1,673 @@
+[
+  {
+    "slug": "valorant",
+    "gameId": "valorant",
+    "name": "Valorant",
+    "released": "2020",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "FPS",
+      "Estratégia"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": "/assets/covers/valorant.webp",
+    "hue": 356,
+    "glyph": "VL",
+    "description": "Valorant é um jogo de FPS e Estratégia lançado em 2020 para PC. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "counter-strike-2",
+    "gameId": "cs2",
+    "name": "Counter-Strike 2",
+    "released": "2023",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "FPS",
+      "Estratégia"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": null,
+    "hue": 34,
+    "glyph": "CS",
+    "description": "Counter-Strike 2 é um jogo de FPS e Estratégia lançado em 2023 para PC. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "league-of-legends",
+    "gameId": "lol",
+    "name": "League of Legends",
+    "released": "2009",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "MOBA",
+      "Estratégia"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": "/assets/covers/lol.webp",
+    "hue": 205,
+    "glyph": "LL",
+    "description": "League of Legends é um jogo de MOBA e Estratégia lançado em 2009 para PC. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "dota-2",
+    "gameId": "dota2",
+    "name": "Dota 2",
+    "released": "2013",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "MOBA",
+      "Estratégia"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": null,
+    "hue": 12,
+    "glyph": "D2",
+    "description": "Dota 2 é um jogo de MOBA e Estratégia lançado em 2013 para PC. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "rocket-league",
+    "gameId": "rocket-league",
+    "name": "Rocket League",
+    "released": "2015",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Esportes",
+      "Corrida"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 210,
+    "glyph": "RL",
+    "description": "Rocket League é um jogo de Esportes e Corrida lançado em 2015 para PC, PlayStation, Xbox e Nintendo Switch. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "fortnite",
+    "gameId": "fortnite",
+    "name": "Fortnite",
+    "released": "2017",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Battle Royale",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Celular"
+    ],
+    "image": "/assets/covers/fortnite.webp",
+    "hue": 268,
+    "glyph": "FN",
+    "description": "Fortnite é um jogo de Battle Royale e Ação lançado em 2017 para PC, PlayStation, Xbox, Nintendo Switch e Celular. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "apex-legends",
+    "gameId": "apex",
+    "name": "Apex Legends",
+    "released": "2019",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Battle Royale",
+      "FPS"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 8,
+    "glyph": "AP",
+    "description": "Apex Legends é um jogo de Battle Royale e FPS lançado em 2019 para PC, PlayStation e Xbox. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "overwatch-2",
+    "gameId": "overwatch2",
+    "name": "Overwatch 2",
+    "released": "2022",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "FPS",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 28,
+    "glyph": "OW",
+    "description": "Overwatch 2 é um jogo de FPS e Ação lançado em 2022 para PC, PlayStation, Xbox e Nintendo Switch. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "minecraft",
+    "gameId": "minecraft",
+    "name": "Minecraft",
+    "released": "2011",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Sandbox",
+      "Sobrevivência",
+      "Aventura"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Celular"
+    ],
+    "image": "/assets/covers/minecraft.webp",
+    "hue": 118,
+    "glyph": "MC",
+    "description": "Minecraft é um jogo de Sandbox, Sobrevivência e Aventura lançado em 2011 para PC, PlayStation, Xbox, Nintendo Switch e Celular."
+  },
+  {
+    "slug": "grand-theft-auto-v",
+    "gameId": "gta5",
+    "name": "Grand Theft Auto V",
+    "released": "2013",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 44,
+    "glyph": "GT",
+    "description": "Grand Theft Auto V é um jogo de Ação e Aventura lançado em 2013 para PC, PlayStation e Xbox."
+  },
+  {
+    "slug": "elden-ring",
+    "gameId": "elden-ring",
+    "name": "Elden Ring",
+    "released": "2022",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "RPG",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 42,
+    "glyph": "ER",
+    "description": "Elden Ring é um jogo de RPG e Ação lançado em 2022 para PC, PlayStation e Xbox."
+  },
+  {
+    "slug": "the-legend-of-zelda-tears-of-the-kingdom",
+    "gameId": "zelda-totk",
+    "name": "Tears of the Kingdom",
+    "released": "2023",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Aventura",
+      "RPG"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "image": "/assets/covers/zelda-totk.webp",
+    "hue": 158,
+    "glyph": "TK",
+    "description": "Tears of the Kingdom é um jogo de Aventura e RPG lançado em 2023 para Nintendo Switch."
+  },
+  {
+    "slug": "baldurs-gate-3",
+    "gameId": "baldurs-gate-3",
+    "name": "Baldur's Gate 3",
+    "released": "2023",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "RPG",
+      "Estratégia"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 320,
+    "glyph": "BG",
+    "description": "Baldur's Gate 3 é um jogo de RPG e Estratégia lançado em 2023 para PC, PlayStation e Xbox."
+  },
+  {
+    "slug": "stardew-valley",
+    "gameId": "stardew",
+    "name": "Stardew Valley",
+    "released": "2016",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Simulação",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Celular"
+    ],
+    "image": null,
+    "hue": 96,
+    "glyph": "SV",
+    "description": "Stardew Valley é um jogo de Simulação e Indie lançado em 2016 para PC, PlayStation, Xbox, Nintendo Switch e Celular."
+  },
+  {
+    "slug": "hades-ii",
+    "gameId": "hades2",
+    "name": "Hades II",
+    "released": "2024",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Roguelike",
+      "Ação",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 288,
+    "glyph": "H2",
+    "description": "Hades II é um jogo de Roguelike, Ação e Indie lançado em 2024 para PC e Nintendo Switch."
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt",
+    "gameId": "the-witcher-3",
+    "name": "The Witcher 3",
+    "released": "2015",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "RPG",
+      "Aventura"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 18,
+    "glyph": "W3",
+    "description": "The Witcher 3 é um jogo de RPG e Aventura lançado em 2015 para PC, PlayStation, Xbox e Nintendo Switch."
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "gameId": "cyberpunk",
+    "name": "Cyberpunk 2077",
+    "released": "2020",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "RPG",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 52,
+    "glyph": "CP",
+    "description": "Cyberpunk 2077 é um jogo de RPG e Ação lançado em 2020 para PC, PlayStation e Xbox."
+  },
+  {
+    "slug": "ea-sports-fc-25",
+    "gameId": "fifa",
+    "name": "EA FC 25",
+    "released": "2024",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Esportes",
+      "Simulação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 148,
+    "glyph": "FC",
+    "description": "EA FC 25 é um jogo de Esportes e Simulação lançado em 2024 para PC, PlayStation, Xbox e Nintendo Switch. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "nba-2k25",
+    "gameId": "nba2k",
+    "name": "NBA 2K25",
+    "released": "2024",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Esportes",
+      "Simulação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 22,
+    "glyph": "NB",
+    "description": "NBA 2K25 é um jogo de Esportes e Simulação lançado em 2024 para PC, PlayStation, Xbox e Nintendo Switch. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "forza-horizon-5",
+    "gameId": "forza",
+    "name": "Forza Horizon 5",
+    "released": "2021",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Corrida",
+      "Simulação"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 192,
+    "glyph": "FH",
+    "description": "Forza Horizon 5 é um jogo de Corrida e Simulação lançado em 2021 para PC e Xbox."
+  },
+  {
+    "slug": "gran-turismo-7",
+    "gameId": "gran-turismo",
+    "name": "Gran Turismo 7",
+    "released": "2022",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Corrida",
+      "Simulação"
+    ],
+    "platforms": [
+      "PlayStation"
+    ],
+    "image": "/assets/covers/gran-turismo.webp",
+    "hue": 218,
+    "glyph": "GT",
+    "description": "Gran Turismo 7 é um jogo de Corrida e Simulação lançado em 2022 para PlayStation. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "street-fighter-6",
+    "gameId": "street-fighter-6",
+    "name": "Street Fighter 6",
+    "released": "2023",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Luta",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 4,
+    "glyph": "SF",
+    "description": "Street Fighter 6 é um jogo de Luta e Ação lançado em 2023 para PC, PlayStation e Xbox. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "tekken-8",
+    "gameId": "tekken8",
+    "name": "Tekken 8",
+    "released": "2024",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Luta",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 340,
+    "glyph": "T8",
+    "description": "Tekken 8 é um jogo de Luta e Ação lançado em 2024 para PC, PlayStation e Xbox. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "rust",
+    "gameId": "rust",
+    "name": "Rust",
+    "released": "2018",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Sobrevivência",
+      "Sandbox"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": null,
+    "hue": 24,
+    "glyph": "RU",
+    "description": "Rust é um jogo de Sobrevivência e Sandbox lançado em 2018 para PC."
+  },
+  {
+    "slug": "terraria",
+    "gameId": "terraria",
+    "name": "Terraria",
+    "released": "2011",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Sandbox",
+      "Aventura",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Celular"
+    ],
+    "image": null,
+    "hue": 174,
+    "glyph": "TR",
+    "description": "Terraria é um jogo de Sandbox, Aventura e Indie lançado em 2011 para PC, PlayStation, Xbox, Nintendo Switch e Celular."
+  },
+  {
+    "slug": "hollow-knight",
+    "gameId": "hollow-knight",
+    "name": "Hollow Knight",
+    "released": "2017",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Aventura",
+      "Indie",
+      "Ação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "image": null,
+    "hue": 232,
+    "glyph": "HK",
+    "description": "Hollow Knight é um jogo de Aventura, Indie e Ação lançado em 2017 para PC, PlayStation, Xbox e Nintendo Switch."
+  },
+  {
+    "slug": "phasmophobia",
+    "gameId": "phasmophobia",
+    "name": "Phasmophobia",
+    "released": "2020",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Terror",
+      "Sobrevivência",
+      "Indie"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": null,
+    "hue": 262,
+    "glyph": "PH",
+    "description": "Phasmophobia é um jogo de Terror, Sobrevivência e Indie lançado em 2020 para PC."
+  },
+  {
+    "slug": "sid-meiers-civilization-vi",
+    "gameId": "civ6",
+    "name": "Civilization VI",
+    "released": "2016",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Estratégia",
+      "Simulação"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Celular"
+    ],
+    "image": null,
+    "hue": 200,
+    "glyph": "C6",
+    "description": "Civilization VI é um jogo de Estratégia e Simulação lançado em 2016 para PC, PlayStation, Xbox, Nintendo Switch e Celular."
+  },
+  {
+    "slug": "age-of-empires-iv",
+    "gameId": "age4",
+    "name": "Age of Empires IV",
+    "released": "2021",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Estratégia"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 38,
+    "glyph": "A4",
+    "description": "Age of Empires IV é um jogo de Estratégia lançado em 2021 para PC e Xbox. Tem cena competitiva e entra no Squad Finder da RIVALY."
+  },
+  {
+    "slug": "world-of-warcraft",
+    "gameId": "wow",
+    "name": "World of Warcraft",
+    "released": "2004",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "MMO",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "image": "/assets/covers/wow.webp",
+    "hue": 210,
+    "glyph": "WW",
+    "description": "World of Warcraft é um jogo de MMO e RPG lançado em 2004 para PC."
+  },
+  {
+    "slug": "final-fantasy-xiv-online",
+    "gameId": "ff14",
+    "name": "Final Fantasy XIV",
+    "released": "2013",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "MMO",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "image": null,
+    "hue": 218,
+    "glyph": "FF",
+    "description": "Final Fantasy XIV é um jogo de MMO e RPG lançado em 2013 para PC, PlayStation e Xbox."
+  },
+  {
+    "slug": "among-us",
+    "gameId": "among-us",
+    "name": "Among Us",
+    "released": "2018",
+    "rating": null,
+    "metacritic": null,
+    "genres": [
+      "Quebra-cabeça",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "Celular"
+    ],
+    "image": null,
+    "hue": 350,
+    "glyph": "AU",
+    "description": "Among Us é um jogo de Quebra-cabeça e Indie lançado em 2018 para PC, Nintendo Switch e Celular."
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Multiplayer real",
+    "text": "Backend, contas de verdade, amigos e chat em tempo real. Hoje a comunidade é simulada no seu navegador.",
+    "status": "next"
+  },
+  {
+    "title": "IA contextual",
+    "text": "Recomendações que leem o seu Passaporte e sugerem o próximo jogo.",
+    "status": "exploring"
+  },
+  {
+    "title": "Sincronização de plataformas",
+    "text": "Importe sua biblioteca real da Steam, PlayStation e Xbox.",
+    "status": "exploring"
+  }
+]

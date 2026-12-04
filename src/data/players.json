@@ -1,0 +1,920 @@
+[
+  {
+    "id": "p01",
+    "nickname": "Matheus",
+    "region": "South America",
+    "games": [
+      "rocket-league",
+      "fifa",
+      "fortnite"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "night",
+      "evening"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "leader",
+      "entry"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "reputation": 94,
+    "matches": 412,
+    "bio": "Shotcaller. Três temporadas de ligas amadoras de RL.",
+    "handle": "matheus"
+  },
+  {
+    "id": "p02",
+    "nickname": "Yuki",
+    "region": "Asia",
+    "games": [
+      "valorant",
+      "apex",
+      "overwatch2"
+    ],
+    "rank": "Master",
+    "schedules": [
+      "latenight",
+      "night"
+    ],
+    "playstyle": "hardcore",
+    "roles": [
+      "sniper",
+      "entry"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "reputation": 91,
+    "matches": 980,
+    "bio": "Treino de mira toda manhã. Review de VOD toda noite.",
+    "handle": "yuki"
+  },
+  {
+    "id": "p03",
+    "nickname": "Lorena",
+    "region": "South America",
+    "games": [
+      "rocket-league",
+      "valorant",
+      "minecraft"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "night"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "support",
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt",
+      "es"
+    ],
+    "reputation": 88,
+    "matches": 356,
+    "bio": "Suporte focado em rotação. Leio o mapa, não o kill feed.",
+    "handle": "lorena"
+  },
+  {
+    "id": "p04",
+    "nickname": "Kaito",
+    "region": "Asia",
+    "games": [
+      "cs2",
+      "valorant"
+    ],
+    "rank": "Elite",
+    "schedules": [
+      "evening",
+      "night"
+    ],
+    "playstyle": "hardcore",
+    "roles": [
+      "entry"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "reputation": 96,
+    "matches": 1420,
+    "bio": "Ex-entry fragger semi-pro. Procurando um time sério.",
+    "handle": "kaito"
+  },
+  {
+    "id": "p05",
+    "nickname": "Bianca",
+    "region": "South America",
+    "games": [
+      "minecraft",
+      "stardew",
+      "among-us",
+      "terraria"
+    ],
+    "rank": "Unranked",
+    "schedules": [
+      "afternoon",
+      "evening"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "support",
+      "flex"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 82,
+    "matches": 74,
+    "bio": "Construindo um mundo de survival, um chunk por vez.",
+    "handle": "bianca"
+  },
+  {
+    "id": "p06",
+    "nickname": "Dmitri",
+    "region": "Europe",
+    "games": [
+      "dota2",
+      "age4",
+      "civ6"
+    ],
+    "rank": "Master",
+    "schedules": [
+      "evening",
+      "night"
+    ],
+    "playstyle": "hardcore",
+    "roles": [
+      "leader",
+      "anchor"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en",
+      "de"
+    ],
+    "reputation": 79,
+    "matches": 2100,
+    "bio": "Nerd de draft. Explico o confronto de rota, você perguntando ou não.",
+    "handle": "dmitri"
+  },
+  {
+    "id": "p07",
+    "nickname": "Sofia",
+    "region": "Europe",
+    "games": [
+      "valorant",
+      "overwatch2",
+      "rocket-league"
+    ],
+    "rank": "Platinum",
+    "schedules": [
+      "evening"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "es",
+      "en"
+    ],
+    "reputation": 90,
+    "matches": 288,
+    "bio": "Call limpa, clima leve, utilitário na hora certa.",
+    "handle": "sofia"
+  },
+  {
+    "id": "p08",
+    "nickname": "Rafa",
+    "region": "South America",
+    "games": [
+      "fifa",
+      "nba2k",
+      "rocket-league"
+    ],
+    "rank": "Platinum",
+    "schedules": [
+      "night",
+      "latenight"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "entry",
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 85,
+    "matches": 530,
+    "bio": "Torneio no fim de semana, grind na semana.",
+    "handle": "rafa"
+  },
+  {
+    "id": "p09",
+    "nickname": "Nova",
+    "region": "North America",
+    "games": [
+      "apex",
+      "fortnite",
+      "valorant"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "latenight"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en"
+    ],
+    "reputation": 87,
+    "matches": 640,
+    "bio": "Main fill. Me dá o espaço que eu preencho.",
+    "handle": "nova"
+  },
+  {
+    "id": "p10",
+    "nickname": "Hugo",
+    "region": "Europe",
+    "games": [
+      "cs2",
+      "rust"
+    ],
+    "rank": "Gold",
+    "schedules": [
+      "morning",
+      "afternoon"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "anchor"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "reputation": 71,
+    "matches": 210,
+    "bio": "Jogo de manhã. Quieto, mas seguro o bomb.",
+    "handle": "hugo"
+  },
+  {
+    "id": "p11",
+    "nickname": "Aisha",
+    "region": "Africa",
+    "games": [
+      "lol",
+      "valorant",
+      "ff14"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "evening",
+      "night"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "leader",
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "reputation": 93,
+    "matches": 870,
+    "bio": "Macro acima de mecânica. Eu chamo, você executa.",
+    "handle": "aisha"
+  },
+  {
+    "id": "p12",
+    "nickname": "Teo",
+    "region": "South America",
+    "games": [
+      "minecraft",
+      "terraria",
+      "hollow-knight"
+    ],
+    "rank": "Unranked",
+    "schedules": [
+      "afternoon"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "flex"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "pt",
+      "es"
+    ],
+    "reputation": 76,
+    "matches": 48,
+    "bio": "100% ou nada. Devagar.",
+    "handle": "teo"
+  },
+  {
+    "id": "p13",
+    "nickname": "Ingrid",
+    "region": "Europe",
+    "games": [
+      "overwatch2",
+      "apex",
+      "rocket-league"
+    ],
+    "rank": "Master",
+    "schedules": [
+      "night"
+    ],
+    "playstyle": "hardcore",
+    "roles": [
+      "anchor",
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "de",
+      "en"
+    ],
+    "reputation": 89,
+    "matches": 1180,
+    "bio": "Cabeça de off-tank. Seguro espaço para você jogar.",
+    "handle": "ingrid"
+  },
+  {
+    "id": "p14",
+    "nickname": "Caio",
+    "region": "South America",
+    "games": [
+      "valorant",
+      "cs2",
+      "fortnite"
+    ],
+    "rank": "Silver",
+    "schedules": [
+      "evening",
+      "night"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "entry"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 68,
+    "matches": 96,
+    "bio": "Novo no competitivo. Aprendo rápido, tilto devagar.",
+    "handle": "caio"
+  },
+  {
+    "id": "p15",
+    "nickname": "Mira",
+    "region": "Oceania",
+    "games": [
+      "lol",
+      "dota2",
+      "age4"
+    ],
+    "rank": "Platinum",
+    "schedules": [
+      "morning",
+      "evening"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "support",
+      "anchor"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en"
+    ],
+    "reputation": 84,
+    "matches": 470,
+    "bio": "Apreciador de vision score.",
+    "handle": "mira"
+  },
+  {
+    "id": "p16",
+    "nickname": "Zé",
+    "region": "South America",
+    "games": [
+      "fifa",
+      "gta5",
+      "forza"
+    ],
+    "rank": "Gold",
+    "schedules": [
+      "night",
+      "latenight"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "flex"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 74,
+    "matches": 132,
+    "bio": "Aqui para me divertir, não para fazer carreira.",
+    "handle": "ze"
+  },
+  {
+    "id": "p17",
+    "nickname": "Priya",
+    "region": "Asia",
+    "games": [
+      "valorant",
+      "lol",
+      "among-us"
+    ],
+    "rank": "Gold",
+    "schedules": [
+      "evening"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "support",
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en"
+    ],
+    "reputation": 86,
+    "matches": 305,
+    "bio": "Call positiva, zero flame. Pergunta pro meu duo.",
+    "handle": "priya"
+  },
+  {
+    "id": "p18",
+    "nickname": "Owen",
+    "region": "North America",
+    "games": [
+      "cs2",
+      "apex",
+      "rust"
+    ],
+    "rank": "Elite",
+    "schedules": [
+      "latenight",
+      "night"
+    ],
+    "playstyle": "hardcore",
+    "roles": [
+      "sniper"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en"
+    ],
+    "reputation": 92,
+    "matches": 1610,
+    "bio": "AWP sem parar. Scrim ter/qui.",
+    "handle": "owen"
+  },
+  {
+    "id": "p19",
+    "nickname": "Lulu",
+    "region": "Europe",
+    "games": [
+      "stardew",
+      "minecraft",
+      "hades2",
+      "hollow-knight"
+    ],
+    "rank": "Unranked",
+    "schedules": [
+      "morning",
+      "afternoon"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "flex"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "fr"
+    ],
+    "reputation": 80,
+    "matches": 38,
+    "bio": "Jogos tranquilos e trilhas longas.",
+    "handle": "lulu"
+  },
+  {
+    "id": "p20",
+    "nickname": "Bruno",
+    "region": "South America",
+    "games": [
+      "rocket-league",
+      "apex",
+      "valorant"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "night",
+      "evening"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "anchor",
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "reputation": 90,
+    "matches": 725,
+    "bio": "Especialista em clutch de último homem. Só ranqueada.",
+    "handle": "bruno"
+  },
+  {
+    "id": "p21",
+    "nickname": "Hana",
+    "region": "Asia",
+    "games": [
+      "overwatch2",
+      "ff14",
+      "street-fighter-6"
+    ],
+    "rank": "Platinum",
+    "schedules": [
+      "night"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "reputation": 88,
+    "matches": 540,
+    "bio": "Suporte principal, DPS secundário quando o time precisa.",
+    "handle": "hana"
+  },
+  {
+    "id": "p22",
+    "nickname": "Diego",
+    "region": "South America",
+    "games": [
+      "cs2",
+      "valorant",
+      "fifa"
+    ],
+    "rank": "Master",
+    "schedules": [
+      "evening",
+      "night"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "leader"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "es",
+      "pt"
+    ],
+    "reputation": 91,
+    "matches": 1030,
+    "bio": "IGL. Call de meio de round é comigo.",
+    "handle": "diego"
+  },
+  {
+    "id": "p23",
+    "nickname": "Fen",
+    "region": "Oceania",
+    "games": [
+      "minecraft",
+      "rust",
+      "terraria"
+    ],
+    "rank": "Silver",
+    "schedules": [
+      "latenight"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "anchor",
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en"
+    ],
+    "reputation": 77,
+    "matches": 190,
+    "bio": "Construtor de base. Se tem parede, fui eu que fiz.",
+    "handle": "fen"
+  },
+  {
+    "id": "p24",
+    "nickname": "Alice",
+    "region": "Europe",
+    "games": [
+      "lol",
+      "valorant",
+      "baldurs-gate-3"
+    ],
+    "rank": "Platinum",
+    "schedules": [
+      "evening",
+      "afternoon"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "flex",
+      "leader"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en",
+      "de"
+    ],
+    "reputation": 83,
+    "matches": 398,
+    "bio": "Estratégia primeiro. Leio nota de patch por diversão.",
+    "handle": "alice"
+  },
+  {
+    "id": "p25",
+    "nickname": "Nando",
+    "region": "South America",
+    "games": [
+      "fortnite",
+      "rocket-league",
+      "fifa"
+    ],
+    "rank": "Bronze",
+    "schedules": [
+      "afternoon"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "entry"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 62,
+    "matches": 55,
+    "bio": "Comecei agora. Tenha paciência.",
+    "handle": "nando"
+  },
+  {
+    "id": "p26",
+    "nickname": "Sasha",
+    "region": "North America",
+    "games": [
+      "apex",
+      "overwatch2",
+      "cs2"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "night",
+      "latenight"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "entry",
+      "sniper"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en",
+      "es"
+    ],
+    "reputation": 86,
+    "matches": 810,
+    "bio": "Agressivo, mas coordenado. Faz a troca comigo.",
+    "handle": "sasha"
+  },
+  {
+    "id": "p27",
+    "nickname": "Luan",
+    "region": "South America",
+    "games": [
+      "lol",
+      "valorant",
+      "fortnite"
+    ],
+    "rank": "Gold",
+    "schedules": [
+      "evening",
+      "night"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "support",
+      "leader"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 87,
+    "matches": 344,
+    "bio": "Gosto de explicar a jogada depois. E de ouvir a sua.",
+    "handle": "luan"
+  },
+  {
+    "id": "p28",
+    "nickname": "Kenji",
+    "region": "Asia",
+    "games": [
+      "street-fighter-6",
+      "tekken8",
+      "overwatch2"
+    ],
+    "rank": "Diamond",
+    "schedules": [
+      "night",
+      "latenight"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "entry"
+    ],
+    "voiceChat": false,
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "reputation": 92,
+    "matches": 1250,
+    "bio": "Jogo de luta é xadrez em alta velocidade.",
+    "handle": "kenji"
+  },
+  {
+    "id": "p29",
+    "nickname": "Valentina",
+    "region": "South America",
+    "games": [
+      "valorant",
+      "apex",
+      "overwatch2"
+    ],
+    "rank": "Platinum",
+    "schedules": [
+      "evening"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "sniper",
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "es",
+      "pt"
+    ],
+    "reputation": 89,
+    "matches": 512,
+    "bio": "Operator na mão, call curta no ouvido.",
+    "handle": "valentina"
+  },
+  {
+    "id": "p30",
+    "nickname": "Theo",
+    "region": "Europe",
+    "games": [
+      "age4",
+      "civ6",
+      "dota2"
+    ],
+    "rank": "Gold",
+    "schedules": [
+      "afternoon",
+      "evening"
+    ],
+    "playstyle": "balanced",
+    "roles": [
+      "leader",
+      "anchor"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "reputation": 81,
+    "matches": 266,
+    "bio": "Macro, economia e paciência. Nessa ordem.",
+    "handle": "theo"
+  },
+  {
+    "id": "p31",
+    "nickname": "Gabi",
+    "region": "South America",
+    "games": [
+      "minecraft",
+      "among-us",
+      "fortnite"
+    ],
+    "rank": "Silver",
+    "schedules": [
+      "afternoon",
+      "evening"
+    ],
+    "playstyle": "casual",
+    "roles": [
+      "support",
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt"
+    ],
+    "reputation": 91,
+    "matches": 158,
+    "bio": "Organizo o servidor, você traz o lanche.",
+    "handle": "gabi"
+  },
+  {
+    "id": "p32",
+    "nickname": "Arjun",
+    "region": "Asia",
+    "games": [
+      "dota2",
+      "lol",
+      "cs2"
+    ],
+    "rank": "Master",
+    "schedules": [
+      "night"
+    ],
+    "playstyle": "hardcore",
+    "roles": [
+      "leader",
+      "support"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "en"
+    ],
+    "reputation": 85,
+    "matches": 1840,
+    "bio": "Draft primeiro, mecânica depois.",
+    "handle": "arjun"
+  },
+  {
+    "id": "p33",
+    "nickname": "Marina",
+    "region": "South America",
+    "games": [
+      "rocket-league",
+      "fifa",
+      "valorant"
+    ],
+    "rank": "Gold",
+    "schedules": [
+      "night"
+    ],
+    "playstyle": "competitive",
+    "roles": [
+      "anchor",
+      "flex"
+    ],
+    "voiceChat": true,
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "reputation": 84,
+    "matches": 377,
+    "bio": "Defendo o gol e o clima do time.",
+    "handle": "marina"
+  }
+]

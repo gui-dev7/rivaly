@@ -1,0 +1,609 @@
+[
+  {
+    "id": "valorant",
+    "title": "Valorant",
+    "genre": [
+      "FPS",
+      "Strategy"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 356,
+    "glyph": "VL",
+    "year": 2020,
+    "competitive": true,
+    "rawgSlug": "valorant",
+    "cover": "/assets/covers/valorant.webp"
+  },
+  {
+    "id": "cs2",
+    "title": "Counter-Strike 2",
+    "genre": [
+      "FPS",
+      "Strategy"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 34,
+    "glyph": "CS",
+    "year": 2023,
+    "competitive": true,
+    "rawgSlug": "counter-strike-2",
+    "cover": null
+  },
+  {
+    "id": "lol",
+    "title": "League of Legends",
+    "genre": [
+      "MOBA",
+      "Strategy"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 205,
+    "glyph": "LL",
+    "year": 2009,
+    "competitive": true,
+    "rawgSlug": "league-of-legends",
+    "cover": "/assets/covers/lol.webp"
+  },
+  {
+    "id": "dota2",
+    "title": "Dota 2",
+    "genre": [
+      "MOBA",
+      "Strategy"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 12,
+    "glyph": "D2",
+    "year": 2013,
+    "competitive": true,
+    "rawgSlug": "dota-2",
+    "cover": null
+  },
+  {
+    "id": "rocket-league",
+    "title": "Rocket League",
+    "genre": [
+      "Sports",
+      "Racing"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "hue": 210,
+    "glyph": "RL",
+    "year": 2015,
+    "competitive": true,
+    "rawgSlug": "rocket-league",
+    "cover": null
+  },
+  {
+    "id": "fortnite",
+    "title": "Fortnite",
+    "genre": [
+      "Battle Royale",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "hue": 268,
+    "glyph": "FN",
+    "year": 2017,
+    "competitive": true,
+    "rawgSlug": "fortnite",
+    "cover": "/assets/covers/fortnite.webp"
+  },
+  {
+    "id": "apex",
+    "title": "Apex Legends",
+    "genre": [
+      "Battle Royale",
+      "FPS"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 8,
+    "glyph": "AP",
+    "year": 2019,
+    "competitive": true,
+    "rawgSlug": "apex-legends",
+    "cover": null
+  },
+  {
+    "id": "overwatch2",
+    "title": "Overwatch 2",
+    "genre": [
+      "FPS",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "hue": 28,
+    "glyph": "OW",
+    "year": 2022,
+    "competitive": true,
+    "rawgSlug": "overwatch-2",
+    "cover": null
+  },
+  {
+    "id": "minecraft",
+    "title": "Minecraft",
+    "genre": [
+      "Sandbox",
+      "Survival",
+      "Adventure"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "hue": 118,
+    "glyph": "MC",
+    "year": 2011,
+    "competitive": false,
+    "rawgSlug": "minecraft",
+    "cover": "/assets/covers/minecraft.webp"
+  },
+  {
+    "id": "gta5",
+    "title": "Grand Theft Auto V",
+    "genre": [
+      "Action",
+      "Adventure"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 44,
+    "glyph": "GT",
+    "year": 2013,
+    "competitive": false,
+    "rawgSlug": "grand-theft-auto-v",
+    "cover": null
+  },
+  {
+    "id": "elden-ring",
+    "title": "Elden Ring",
+    "genre": [
+      "RPG",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 42,
+    "glyph": "ER",
+    "year": 2022,
+    "competitive": false,
+    "rawgSlug": "elden-ring",
+    "cover": null
+  },
+  {
+    "id": "zelda-totk",
+    "title": "Tears of the Kingdom",
+    "genre": [
+      "Adventure",
+      "RPG"
+    ],
+    "platform": [
+      "switch"
+    ],
+    "hue": 158,
+    "glyph": "TK",
+    "year": 2023,
+    "competitive": false,
+    "rawgSlug": "the-legend-of-zelda-tears-of-the-kingdom",
+    "cover": "/assets/covers/zelda-totk.webp"
+  },
+  {
+    "id": "baldurs-gate-3",
+    "title": "Baldur's Gate 3",
+    "genre": [
+      "RPG",
+      "Strategy"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 320,
+    "glyph": "BG",
+    "year": 2023,
+    "competitive": false,
+    "rawgSlug": "baldurs-gate-3",
+    "cover": null
+  },
+  {
+    "id": "stardew",
+    "title": "Stardew Valley",
+    "genre": [
+      "Simulation",
+      "Indie"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "hue": 96,
+    "glyph": "SV",
+    "year": 2016,
+    "competitive": false,
+    "rawgSlug": "stardew-valley",
+    "cover": null
+  },
+  {
+    "id": "hades2",
+    "title": "Hades II",
+    "genre": [
+      "Roguelike",
+      "Action",
+      "Indie"
+    ],
+    "platform": [
+      "pc",
+      "switch"
+    ],
+    "hue": 288,
+    "glyph": "H2",
+    "year": 2024,
+    "competitive": false,
+    "rawgSlug": "hades-ii",
+    "cover": null
+  },
+  {
+    "id": "the-witcher-3",
+    "title": "The Witcher 3",
+    "genre": [
+      "RPG",
+      "Adventure"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "hue": 18,
+    "glyph": "W3",
+    "year": 2015,
+    "competitive": false,
+    "rawgSlug": "the-witcher-3-wild-hunt",
+    "cover": null
+  },
+  {
+    "id": "cyberpunk",
+    "title": "Cyberpunk 2077",
+    "genre": [
+      "RPG",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 52,
+    "glyph": "CP",
+    "year": 2020,
+    "competitive": false,
+    "rawgSlug": "cyberpunk-2077",
+    "cover": null
+  },
+  {
+    "id": "fifa",
+    "title": "EA FC 25",
+    "genre": [
+      "Sports",
+      "Simulation"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "hue": 148,
+    "glyph": "FC",
+    "year": 2024,
+    "competitive": true,
+    "rawgSlug": "ea-sports-fc-25",
+    "cover": null
+  },
+  {
+    "id": "nba2k",
+    "title": "NBA 2K25",
+    "genre": [
+      "Sports",
+      "Simulation"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "hue": 22,
+    "glyph": "NB",
+    "year": 2024,
+    "competitive": true,
+    "rawgSlug": "nba-2k25",
+    "cover": null
+  },
+  {
+    "id": "forza",
+    "title": "Forza Horizon 5",
+    "genre": [
+      "Racing",
+      "Simulation"
+    ],
+    "platform": [
+      "pc",
+      "xbox"
+    ],
+    "hue": 192,
+    "glyph": "FH",
+    "year": 2021,
+    "competitive": false,
+    "rawgSlug": "forza-horizon-5",
+    "cover": null
+  },
+  {
+    "id": "gran-turismo",
+    "title": "Gran Turismo 7",
+    "genre": [
+      "Racing",
+      "Simulation"
+    ],
+    "platform": [
+      "playstation"
+    ],
+    "hue": 218,
+    "glyph": "GT",
+    "year": 2022,
+    "competitive": true,
+    "rawgSlug": "gran-turismo-7",
+    "cover": "/assets/covers/gran-turismo.webp"
+  },
+  {
+    "id": "street-fighter-6",
+    "title": "Street Fighter 6",
+    "genre": [
+      "Fighting",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 4,
+    "glyph": "SF",
+    "year": 2023,
+    "competitive": true,
+    "rawgSlug": "street-fighter-6",
+    "cover": null
+  },
+  {
+    "id": "tekken8",
+    "title": "Tekken 8",
+    "genre": [
+      "Fighting",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 340,
+    "glyph": "T8",
+    "year": 2024,
+    "competitive": true,
+    "rawgSlug": "tekken-8",
+    "cover": null
+  },
+  {
+    "id": "rust",
+    "title": "Rust",
+    "genre": [
+      "Survival",
+      "Sandbox"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 24,
+    "glyph": "RU",
+    "year": 2018,
+    "competitive": false,
+    "rawgSlug": "rust",
+    "cover": null
+  },
+  {
+    "id": "terraria",
+    "title": "Terraria",
+    "genre": [
+      "Sandbox",
+      "Adventure",
+      "Indie"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "hue": 174,
+    "glyph": "TR",
+    "year": 2011,
+    "competitive": false,
+    "rawgSlug": "terraria",
+    "cover": null
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "genre": [
+      "Adventure",
+      "Indie",
+      "Action"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "hue": 232,
+    "glyph": "HK",
+    "year": 2017,
+    "competitive": false,
+    "rawgSlug": "hollow-knight",
+    "cover": null
+  },
+  {
+    "id": "phasmophobia",
+    "title": "Phasmophobia",
+    "genre": [
+      "Horror",
+      "Survival",
+      "Indie"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 262,
+    "glyph": "PH",
+    "year": 2020,
+    "competitive": false,
+    "rawgSlug": "phasmophobia",
+    "cover": null
+  },
+  {
+    "id": "civ6",
+    "title": "Civilization VI",
+    "genre": [
+      "Strategy",
+      "Simulation"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "hue": 200,
+    "glyph": "C6",
+    "year": 2016,
+    "competitive": false,
+    "rawgSlug": "sid-meiers-civilization-vi",
+    "cover": null
+  },
+  {
+    "id": "age4",
+    "title": "Age of Empires IV",
+    "genre": [
+      "Strategy"
+    ],
+    "platform": [
+      "pc",
+      "xbox"
+    ],
+    "hue": 38,
+    "glyph": "A4",
+    "year": 2021,
+    "competitive": true,
+    "rawgSlug": "age-of-empires-iv",
+    "cover": null
+  },
+  {
+    "id": "wow",
+    "title": "World of Warcraft",
+    "genre": [
+      "MMO",
+      "RPG"
+    ],
+    "platform": [
+      "pc"
+    ],
+    "hue": 210,
+    "glyph": "WW",
+    "year": 2004,
+    "competitive": false,
+    "rawgSlug": "world-of-warcraft",
+    "cover": "/assets/covers/wow.webp"
+  },
+  {
+    "id": "ff14",
+    "title": "Final Fantasy XIV",
+    "genre": [
+      "MMO",
+      "RPG"
+    ],
+    "platform": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "hue": 218,
+    "glyph": "FF",
+    "year": 2013,
+    "competitive": false,
+    "rawgSlug": "final-fantasy-xiv-online",
+    "cover": null
+  },
+  {
+    "id": "among-us",
+    "title": "Among Us",
+    "genre": [
+      "Puzzle",
+      "Indie"
+    ],
+    "platform": [
+      "pc",
+      "switch",
+      "mobile"
+    ],
+    "hue": 350,
+    "glyph": "AU",
+    "year": 2018,
+    "competitive": false,
+    "rawgSlug": "among-us",
+    "cover": null
+  }
+]

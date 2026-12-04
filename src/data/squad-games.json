@@ -1,0 +1,50 @@
+[
+  {
+    "gameId": "valorant",
+    "rawgSlug": "valorant"
+  },
+  {
+    "gameId": "cs2",
+    "rawgSlug": "counter-strike-2"
+  },
+  {
+    "gameId": "lol",
+    "rawgSlug": "league-of-legends"
+  },
+  {
+    "gameId": "dota2",
+    "rawgSlug": "dota-2"
+  },
+  {
+    "gameId": "rocket-league",
+    "rawgSlug": "rocket-league"
+  },
+  {
+    "gameId": "fortnite",
+    "rawgSlug": "fortnite"
+  },
+  {
+    "gameId": "apex",
+    "rawgSlug": "apex-legends"
+  },
+  {
+    "gameId": "overwatch2",
+    "rawgSlug": "overwatch-2"
+  },
+  {
+    "gameId": "fifa",
+    "rawgSlug": "ea-sports-fc-25"
+  },
+  {
+    "gameId": "minecraft",
+    "rawgSlug": "minecraft"
+  },
+  {
+    "gameId": "rust",
+    "rawgSlug": "rust"
+  },
+  {
+    "gameId": "age4",
+    "rawgSlug": "age-of-empires-iv"
+  }
+]

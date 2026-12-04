@@ -1,0 +1,624 @@
+{
+  "attributes": [
+    {
+      "id": "competitive",
+      "label": "Competitivo",
+      "color": "var(--color-dna-competitive)",
+      "description": "O quanto vencer te move."
+    },
+    {
+      "id": "social",
+      "label": "Social",
+      "color": "var(--color-dna-social)",
+      "description": "O quanto você joga com e pelos outros."
+    },
+    {
+      "id": "explorer",
+      "label": "Explorador",
+      "color": "var(--color-dna-explorer)",
+      "description": "Sua atração por descobrir em vez de repetir."
+    },
+    {
+      "id": "strategist",
+      "label": "Estrategista",
+      "color": "var(--color-dna-strategist)",
+      "description": "O quanto você planeja antes de agir."
+    },
+    {
+      "id": "achiever",
+      "label": "Realizador",
+      "color": "var(--color-dna-achiever)",
+      "description": "Sua vontade de terminar o que começa."
+    },
+    {
+      "id": "collector",
+      "label": "Colecionador",
+      "color": "var(--color-dna-collector)",
+      "description": "O quanto você valoriza ter e completar coleções."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Você acabou de instalar um jogo novo. O que faz primeiro?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sair explorando tudo",
+          "weights": {
+            "explorer": 5,
+            "collector": 2,
+            "social": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Aprender bem as mecânicas antes de tudo",
+          "weights": {
+            "strategist": 5,
+            "achiever": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "Cair direto numa ranqueada",
+          "weights": {
+            "competitive": 5,
+            "achiever": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Chamar os amigos e abrir um lobby",
+          "weights": {
+            "social": 5,
+            "competitive": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "O que de fato te motiva a continuar jogando?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vencer",
+          "weights": {
+            "competitive": 5,
+            "achiever": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "Descobrir algo novo",
+          "weights": {
+            "explorer": 5,
+            "collector": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "Completar tudo o que dá para completar",
+          "weights": {
+            "achiever": 5,
+            "collector": 3
+          }
+        },
+        {
+          "id": "d",
+          "label": "As pessoas com quem eu jogo",
+          "weights": {
+            "social": 5,
+            "strategist": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Dentro de um time, você naturalmente tende a…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Liderar e fazer as calls",
+          "weights": {
+            "strategist": 4,
+            "competitive": 3,
+            "social": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "Executar o plano com precisão",
+          "weights": {
+            "competitive": 4,
+            "achiever": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Analisar e adaptar a estratégia",
+          "weights": {
+            "strategist": 5,
+            "explorer": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Dar suporte e manter a moral",
+          "weights": {
+            "social": 5,
+            "achiever": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "De qual destes você se gabaria mais?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Um rank competitivo de elite",
+          "weights": {
+            "competitive": 5,
+            "achiever": 3
+          }
+        },
+        {
+          "id": "b",
+          "label": "Um save com 100% de conclusão",
+          "weights": {
+            "achiever": 5,
+            "collector": 4
+          }
+        },
+        {
+          "id": "c",
+          "label": "Um item raro que ninguém mais tem",
+          "weights": {
+            "collector": 5,
+            "explorer": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Um clutch que seu squad comenta até hoje",
+          "weights": {
+            "social": 4,
+            "competitive": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Você perde cinco ranqueadas seguidas. Qual é a sua reação?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Entrar na fila de novo na hora — a maré vira",
+          "weights": {
+            "competitive": 5,
+            "achiever": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "Revisar o que deu errado antes de voltar",
+          "weights": {
+            "strategist": 5,
+            "achiever": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "Mudar para algo relaxante por um tempo",
+          "weights": {
+            "explorer": 4,
+            "social": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Chamar o squad na call e jogar junto",
+          "weights": {
+            "social": 5,
+            "competitive": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Qual missão secundária você aceita?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A que dá o melhor equipamento",
+          "weights": {
+            "achiever": 4,
+            "collector": 3,
+            "competitive": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "A que esconde uma área secreta",
+          "weights": {
+            "explorer": 5,
+            "collector": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "A que tem a história mais interessante",
+          "weights": {
+            "explorer": 4,
+            "social": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Todas, em ordem, no checklist",
+          "weights": {
+            "achiever": 5,
+            "collector": 4,
+            "strategist": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "O que você acha de chat de voz com desconhecidos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Essencial — coordenação ganha partida",
+          "weights": {
+            "social": 4,
+            "strategist": 3,
+            "competitive": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "Tranquilo, se o pessoal for de boa",
+          "weights": {
+            "social": 3,
+            "strategist": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "Só com gente que eu já conheço",
+          "weights": {
+            "social": 2,
+            "explorer": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "Prefiro jogar em silêncio",
+          "weights": {
+            "explorer": 3,
+            "achiever": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Um evento por tempo limitado chega com cosméticos exclusivos.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Limpo todos os objetivos antes de acabar",
+          "weights": {
+            "collector": 5,
+            "achiever": 4
+          }
+        },
+        {
+          "id": "b",
+          "label": "Avalio se as recompensas valem o tempo",
+          "weights": {
+            "strategist": 4,
+            "achiever": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "Só me importo com a playlist competitiva",
+          "weights": {
+            "competitive": 5,
+            "strategist": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "Faço se os meus amigos estiverem fazendo",
+          "weights": {
+            "social": 5,
+            "collector": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "prompt": "Qual destas sessões você mais gostaria de jogar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Um torneio valendo de verdade",
+          "weights": {
+            "competitive": 5,
+            "strategist": 2,
+            "achiever": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Uma noite longa de mundo aberto sem objetivo",
+          "weights": {
+            "explorer": 5,
+            "collector": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "Um time de cinco treinando estratégias",
+          "weights": {
+            "social": 4,
+            "strategist": 4
+          }
+        },
+        {
+          "id": "d",
+          "label": "Fazendo o grind das últimas conquistas de um jogo",
+          "weights": {
+            "achiever": 5,
+            "collector": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "prompt": "Por fim — o que faria uma plataforma como esta valer a pena?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Encontrar parceiros do meu nível",
+          "weights": {
+            "competitive": 4,
+            "social": 3,
+            "strategist": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Registrar tudo o que eu já joguei",
+          "weights": {
+            "collector": 5,
+            "achiever": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Descobrir jogos que eu nunca acharia sozinho",
+          "weights": {
+            "explorer": 5,
+            "collector": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Provar o que eu já conquistei",
+          "weights": {
+            "achiever": 4,
+            "competitive": 3,
+            "collector": 2
+          }
+        }
+      ]
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "tactician",
+      "name": "O Tático",
+      "primary": "strategist",
+      "secondary": "competitive",
+      "tagline": "Você vence a partida antes de ela começar.",
+      "description": "Você trata cada jogo como um sistema a resolver. Lê notas de patch, ensaia setups e, quando a luta começa, já conhece os três jeitos de ela terminar.",
+      "traits": [
+        "Planeja dois rounds à frente",
+        "Se adapta no meio da partida",
+        "Transforma derrota em dado"
+      ],
+      "roles": [
+        "leader",
+        "anchor"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "captain",
+      "name": "O Capitão",
+      "primary": "social",
+      "secondary": "strategist",
+      "tagline": "O squad funciona porque você está nele.",
+      "description": "Você é o motivo de um grupo de cinco virar time. Define o tom, mantém a comunicação limpa e garante que o plano chegue a todo mundo.",
+      "traits": [
+        "Shotcaller nato",
+        "Mantém a moral firme",
+        "Monta squads duradouros"
+      ],
+      "roles": [
+        "leader",
+        "support"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "gladiator",
+      "name": "O Gladiador",
+      "primary": "competitive",
+      "secondary": "social",
+      "tagline": "Você traz a briga e traz a galera.",
+      "description": "Competir só tem graça com plateia. Você acelera o ritmo, troca todo duelo e puxa seu squad para cima no ranking.",
+      "traits": [
+        "Presença de linha de frente",
+        "Cresce sob pressão",
+        "Joga pela vitória do time"
+      ],
+      "roles": [
+        "entry",
+        "flex"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "archivist",
+      "name": "O Arquivista",
+      "primary": "collector",
+      "secondary": "explorer",
+      "tagline": "Se existe, você já catalogou.",
+      "description": "Sua biblioteca é um museu. Você caça o drop raro, a sala escondida, o registro que ninguém se deu o trabalho de preencher — e depois organiza tudo.",
+      "traits": [
+        "Completa coleções",
+        "Acha o conteúdo escondido",
+        "Documenta tudo"
+      ],
+      "roles": [
+        "flex",
+        "support"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "pioneer",
+      "name": "O Pioneiro",
+      "primary": "explorer",
+      "secondary": "achiever",
+      "tagline": "Você termina o mapa e depois procura a borda dele.",
+      "description": "O que ainda não viu é o que te puxa, e você é teimoso o bastante para chegar lá. Mundos novos e, depois, cada canto deles.",
+      "traits": [
+        "Mapeia o desconhecido",
+        "Termina o que começa",
+        "Pouca paciência com rotina"
+      ],
+      "roles": [
+        "flex",
+        "entry"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "strategist",
+      "name": "O Estrategista",
+      "primary": "strategist",
+      "tagline": "Todo movimento tem um motivo.",
+      "description": "Você prefere pensar uma vez a reagir cinco. Posicionamento, timing e informação são suas armas de verdade.",
+      "traits": [
+        "Lê o mapa",
+        "Joga o jogo longo",
+        "Calmo sob pressão"
+      ],
+      "roles": [
+        "leader",
+        "anchor"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "champion",
+      "name": "O Campeão",
+      "primary": "competitive",
+      "tagline": "Segundo lugar é uma lista de tarefas.",
+      "description": "Você mede sessões em vitórias. O ranqueado não é um modo secundário para você — é o jogo, e você pretende subir.",
+      "traits": [
+        "Melhora sem parar",
+        "Mentalidade de clutch",
+        "Ranqueada em primeiro lugar"
+      ],
+      "roles": [
+        "entry",
+        "sniper"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "explorer",
+      "name": "O Explorador",
+      "primary": "explorer",
+      "tagline": "O mapa é uma sugestão.",
+      "description": "Você joga do jeito que os outros viajam. Objetivos são opcionais; o interessante está sempre um pouco fora da trilha.",
+      "traits": [
+        "Movido por curiosidade",
+        "Acha o segredo primeiro",
+        "Joga em largura, não em profundidade"
+      ],
+      "roles": [
+        "flex",
+        "sniper"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "collector",
+      "name": "O Colecionador",
+      "primary": "collector",
+      "tagline": "Nada está completo até estar completo.",
+      "description": "Raridade significa algo para você. Prateleira cheia também. Sua biblioteca não é uma lista de jogos — é o registro de tudo o que você conquistou.",
+      "traits": [
+        "Caça itens raros",
+        "Faz curadoria da biblioteca",
+        "Nunca vende nada"
+      ],
+      "roles": [
+        "support",
+        "flex"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "socializer",
+      "name": "O Sociável",
+      "primary": "social",
+      "tagline": "O lobby é o que importa.",
+      "description": "O jogo é a desculpa; as pessoas são o motivo. Você prefere perder rindo com amigos a vencer sozinho em silêncio.",
+      "traits": [
+        "Monta o lobby",
+        "Mantém todo mundo jogando",
+        "Comunicação excelente"
+      ],
+      "roles": [
+        "support",
+        "flex"
+      ],
+      "accent": "var(--color-primary)"
+    },
+    {
+      "id": "completionist",
+      "name": "O Completista",
+      "primary": "achiever",
+      "tagline": "Os créditos são a metade do caminho.",
+      "description": "Um jogo inacabado te incomoda pessoalmente. Você conclui a campanha principal, depois as missões opcionais e, por fim, aquela que a wiki esqueceu.",
+      "traits": [
+        "100% ou nada",
+        "Extremamente persistente",
+        "Movido por checklist"
+      ],
+      "roles": [
+        "anchor",
+        "flex"
+      ],
+      "accent": "var(--color-primary)"
+    }
+  ]
+}

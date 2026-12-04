@@ -1,0 +1,467 @@
+{
+  "platforms": [
+    {
+      "id": "pc",
+      "label": "PC"
+    },
+    {
+      "id": "playstation",
+      "label": "PlayStation"
+    },
+    {
+      "id": "xbox",
+      "label": "Xbox"
+    },
+    {
+      "id": "switch",
+      "label": "Nintendo Switch"
+    },
+    {
+      "id": "mobile",
+      "label": "Celular"
+    }
+  ],
+  "genres": [
+    {
+      "id": "FPS",
+      "label": "FPS"
+    },
+    {
+      "id": "Battle Royale",
+      "label": "Battle Royale"
+    },
+    {
+      "id": "MOBA",
+      "label": "MOBA"
+    },
+    {
+      "id": "RPG",
+      "label": "RPG"
+    },
+    {
+      "id": "Action",
+      "label": "Ação"
+    },
+    {
+      "id": "Adventure",
+      "label": "Aventura"
+    },
+    {
+      "id": "Strategy",
+      "label": "Estratégia"
+    },
+    {
+      "id": "Simulation",
+      "label": "Simulação"
+    },
+    {
+      "id": "Sports",
+      "label": "Esportes"
+    },
+    {
+      "id": "Racing",
+      "label": "Corrida"
+    },
+    {
+      "id": "Sandbox",
+      "label": "Sandbox"
+    },
+    {
+      "id": "Survival",
+      "label": "Sobrevivência"
+    },
+    {
+      "id": "Horror",
+      "label": "Terror"
+    },
+    {
+      "id": "Fighting",
+      "label": "Luta"
+    },
+    {
+      "id": "Puzzle",
+      "label": "Quebra-cabeça"
+    },
+    {
+      "id": "Roguelike",
+      "label": "Roguelike"
+    },
+    {
+      "id": "MMO",
+      "label": "MMO"
+    },
+    {
+      "id": "Indie",
+      "label": "Indie"
+    }
+  ],
+  "rankLadder": [
+    {
+      "id": "Unranked",
+      "label": "Sem rank"
+    },
+    {
+      "id": "Bronze",
+      "label": "Bronze"
+    },
+    {
+      "id": "Silver",
+      "label": "Prata"
+    },
+    {
+      "id": "Gold",
+      "label": "Ouro"
+    },
+    {
+      "id": "Platinum",
+      "label": "Platina"
+    },
+    {
+      "id": "Diamond",
+      "label": "Diamante"
+    },
+    {
+      "id": "Master",
+      "label": "Mestre"
+    },
+    {
+      "id": "Elite",
+      "label": "Elite"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "morning",
+      "label": "Manhã",
+      "hint": "06:00 – 12:00"
+    },
+    {
+      "id": "afternoon",
+      "label": "Tarde",
+      "hint": "12:00 – 18:00"
+    },
+    {
+      "id": "evening",
+      "label": "Noite",
+      "hint": "18:00 – 22:00"
+    },
+    {
+      "id": "night",
+      "label": "Madrugada",
+      "hint": "22:00 – 02:00"
+    },
+    {
+      "id": "latenight",
+      "label": "Alta madrugada",
+      "hint": "02:00 – 06:00"
+    }
+  ],
+  "playstyles": [
+    {
+      "id": "casual",
+      "label": "Casual",
+      "hint": "Jogo para relaxar"
+    },
+    {
+      "id": "balanced",
+      "label": "Equilibrado",
+      "hint": "Diversão primeiro, mas quero ganhar"
+    },
+    {
+      "id": "competitive",
+      "label": "Competitivo",
+      "hint": "Rank importa"
+    },
+    {
+      "id": "hardcore",
+      "label": "Hardcore",
+      "hint": "Scrim, review de VOD, o pacote completo"
+    }
+  ],
+  "roles": [
+    {
+      "id": "leader",
+      "label": "Líder",
+      "hint": "Faz as chamadas"
+    },
+    {
+      "id": "entry",
+      "label": "Entry",
+      "hint": "Abre o confronto"
+    },
+    {
+      "id": "support",
+      "label": "Suporte",
+      "hint": "Utilitário e cobertura"
+    },
+    {
+      "id": "anchor",
+      "label": "Âncora",
+      "hint": "Segura a linha"
+    },
+    {
+      "id": "sniper",
+      "label": "Sniper",
+      "hint": "Controle de longa distância"
+    },
+    {
+      "id": "flex",
+      "label": "Flex",
+      "hint": "Preenche o que estiver faltando"
+    }
+  ],
+  "complementaryRoles": {
+    "leader": [
+      "entry",
+      "support",
+      "anchor",
+      "sniper"
+    ],
+    "entry": [
+      "support",
+      "anchor",
+      "leader"
+    ],
+    "support": [
+      "entry",
+      "sniper",
+      "leader"
+    ],
+    "anchor": [
+      "entry",
+      "flex",
+      "leader"
+    ],
+    "sniper": [
+      "support",
+      "anchor",
+      "leader"
+    ],
+    "flex": [
+      "leader",
+      "entry",
+      "support",
+      "anchor",
+      "sniper"
+    ]
+  },
+  "languages": [
+    {
+      "id": "pt",
+      "label": "Português"
+    },
+    {
+      "id": "en",
+      "label": "English"
+    },
+    {
+      "id": "es",
+      "label": "Español"
+    },
+    {
+      "id": "fr",
+      "label": "Français"
+    },
+    {
+      "id": "de",
+      "label": "Deutsch"
+    },
+    {
+      "id": "ja",
+      "label": "日本語"
+    }
+  ],
+  "regions": [
+    {
+      "id": "South America",
+      "label": "América do Sul"
+    },
+    {
+      "id": "North America",
+      "label": "América do Norte"
+    },
+    {
+      "id": "Europe",
+      "label": "Europa"
+    },
+    {
+      "id": "Asia",
+      "label": "Ásia"
+    },
+    {
+      "id": "Oceania",
+      "label": "Oceania"
+    },
+    {
+      "id": "Africa",
+      "label": "África"
+    },
+    {
+      "id": "Global",
+      "label": "Global"
+    }
+  ],
+  "arenaTiers": [
+    {
+      "id": "bronze",
+      "label": "Bronze",
+      "min": 0
+    },
+    {
+      "id": "silver",
+      "label": "Prata",
+      "min": 900
+    },
+    {
+      "id": "gold",
+      "label": "Ouro",
+      "min": 1100
+    },
+    {
+      "id": "platinum",
+      "label": "Platina",
+      "min": 1300
+    },
+    {
+      "id": "diamond",
+      "label": "Diamante",
+      "min": 1500
+    },
+    {
+      "id": "legend",
+      "label": "Lenda",
+      "min": 1700
+    }
+  ],
+  "rarities": {
+    "common": {
+      "label": "Comum",
+      "weight": 1
+    },
+    "uncommon": {
+      "label": "Incomum",
+      "weight": 2
+    },
+    "rare": {
+      "label": "Rara",
+      "weight": 4
+    },
+    "epic": {
+      "label": "Épica",
+      "weight": 7
+    },
+    "legendary": {
+      "label": "Lendária",
+      "weight": 12
+    }
+  },
+  "xpRules": {
+    "createPassport": {
+      "amount": 100,
+      "label": "Passaporte Gamer criado"
+    },
+    "completeDna": {
+      "amount": 200,
+      "label": "DNA Gamer concluído"
+    },
+    "addGame": {
+      "amount": 50,
+      "label": "Jogo adicionado à Biblioteca"
+    },
+    "completeGame": {
+      "amount": 75,
+      "label": "Jogo zerado"
+    },
+    "rateGame": {
+      "amount": 15,
+      "label": "Jogo avaliado"
+    },
+    "updateGame": {
+      "amount": 10,
+      "label": "Entrada da Biblioteca atualizada"
+    },
+    "logHours": {
+      "amount": 5,
+      "label": "Horas registradas"
+    },
+    "squadSearch": {
+      "amount": 150,
+      "label": "Busca de squad concluída"
+    },
+    "saveTeammate": {
+      "amount": 60,
+      "label": "Parceiro salvo no squad"
+    },
+    "perfectMatch": {
+      "amount": 120,
+      "label": "Match de alta compatibilidade"
+    },
+    "completeProfile": {
+      "amount": 200,
+      "label": "Passaporte 100% completo"
+    },
+    "updateProfile": {
+      "amount": 25,
+      "label": "Passaporte atualizado"
+    },
+    "achievement": {
+      "amount": 40,
+      "label": "Conquista desbloqueada"
+    },
+    "squadSession": {
+      "amount": 120,
+      "label": "Sessão de squad concluída"
+    },
+    "markAlly": {
+      "amount": 30,
+      "label": "Aliado declarado"
+    },
+    "markRival": {
+      "amount": 30,
+      "label": "Rival declarado"
+    },
+    "joinClan": {
+      "amount": 150,
+      "label": "Entrou em um clã"
+    },
+    "createClan": {
+      "amount": 200,
+      "label": "Clã criado"
+    },
+    "arenaWin": {
+      "amount": 90,
+      "label": "Vitória na Arena"
+    },
+    "arenaMatch": {
+      "amount": 35,
+      "label": "Partida de Arena disputada"
+    },
+    "arenaBalance": {
+      "amount": 1,
+      "label": "Bônus de equilíbrio na Arena"
+    },
+    "feedPost": {
+      "amount": 20,
+      "label": "Post publicado no Feed"
+    },
+    "feedReaction": {
+      "amount": 5,
+      "label": "Reação no Feed"
+    }
+  },
+  "clanCapacity": 8,
+  "clanPolicies": {
+    "open": {
+      "label": "Aberto",
+      "hint": "Entra na hora quem cumpre os requisitos."
+    },
+    "application": {
+      "label": "Candidatura",
+      "hint": "O clã lê a sua mensagem e responde."
+    },
+    "invite": {
+      "label": "Só convite",
+      "hint": "Só entra quem for convidado por um membro."
+    }
+  }
+}
