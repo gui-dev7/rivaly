@@ -1,64 +1,42 @@
 # Roteiro da RIVALY
 
-O que já existe, o que a V2 e a V3 entregaram e o que continua no futuro. As fases estão ordenadas por dependência técnica: quase tudo o que falta depende de um backend.
+O que cada fase entregou e o que continua no futuro. As próximas etapas estão ordenadas por dependência técnica: quase tudo o que falta depende de um backend com contas reais.
 
 ## Entregue na V2 (comunidade simulada)
 
-A V2 trouxe a camada social, **sem backend**. Os outros jogadores são perfis semeados e o comportamento deles sai de um motor determinístico que explica cada decisão (`js/domain/community.js`).
-
-- [x] Sessão de squad: escolher de 2 a 4 jogadores ou sortear, com o placar e a conta do resultado.
-- [x] Pós-partida: Aliado, Rival ou Neutro, elogios e ações contextuais.
-- [x] Arena: duelo, squad e Clã vs Clã, rating no estilo Elo, temporada semanal, ranking e histórico.
-- [x] Clãs: explorar com compatibilidade, entrar, candidatar-se, criar, gerenciar elenco e meta semanal.
-- [x] Feed: posts, reações (GG, Respeito, Rivalidade), comentários e abas por clã, aliados, rivais e Arena.
-- [x] Centro de convites: convites de clã, respostas de candidatura e desafios.
-- [x] Bootstrap 5.3 local como infraestrutura visual, mapa do site, página 404 e CSP.
+- [x] Sessão de squad, pós-partida (Aliado, Rival, Neutro), Arena com rating Elo, Clãs, Feed e convites, tudo simulado e determinístico.
 
 ## Entregue na V3 (organização, matemática e agenda)
 
-- [x] `js/` em pastas por responsabilidade (`pages`, `core`, `domain`, `ui`).
-- [x] `formulas.js`: funções de 1º e 2º grau, Bhaskara e bônus de equilíbrio da Arena, com testes.
-- [x] Agenda da semana: matriz 7 × 5, mapa de calor do squad e melhor horário.
-- [x] Início com o nível em destaque (HUD).
+- [x] `formulas.js` com funções de 1º e 2º grau e Bhaskara; Agenda da semana como matriz 7 × 5; HUD do nível.
 
-## Fase 1: fundação técnica, dados e autenticação
+## Entregue na Fase 4 (nova base)
 
-- [ ] Backend com contas reais, amigos e mensagens.
+- [x] Next.js 16 (App Router) + React 19 + TypeScript `strict` + Tailwind CSS 4, com os tokens da marca.
+- [x] API própria em Route Handlers: catálogo da RAWG com reserva local e API simulada da comunidade, com contrato `{ data, meta }` / `{ error }`.
+- [x] Domínio portado para TypeScript com teste de paridade (compatibilidade, XP, Elo, comunidade, DNA, emblema).
+- [x] Squad Finder com breakdown dos 7 fatores; tabela de pontuação e duelos na Arena; clãs com candidatura explicada; DNA Gamer, conquistas e biblioteca no Passaporte.
+- [x] Segurança: CSP com nonce, validação com zod em toda rota, limite de requisições, chave só no servidor.
+- [x] Avatares gerados no próprio site (sem DiceBear).
+
+Ficaram na tag `v3.0.0` e voltam depois, se fizerem sentido: Feed simulado, sessões de squad com pós-partida, Agenda 7 × 5, Clã vs Clã, criação e gestão de clã com editor de emblema, tour guiado e temas de cor.
+
+## Ainda não implementado
+
+### Backend e contas
 - [ ] Banco de dados para usuários, perfis, conquistas, XP e progresso.
-- [ ] Login com Google ou Microsoft (OAuth).
-- [ ] APIs próprias para arte de jogos (hoje a Steam CDN é consumida direto) e para um chatbot.
+- [ ] Contas reais com login (Google ou Microsoft, OAuth com PKCE) e sincronização entre aparelhos.
+- [ ] Limite de requisições com store compartilhado (Redis), regras de jogo (rating, XP) calculadas no servidor.
 
-## Fase 2: perfis e conexões sociais reais
+### Social de verdade
+- [ ] Jogadores reais, amigos, convites e Feed com posts, reações e comentários.
+- [ ] Chat em tempo real, status ao vivo e lobby entre amigos.
 
-- [ ] Edição completa do perfil: background, jogo favorito, posição favorita e outras preferências.
-- [ ] Música do perfil e links de canais e redes sociais.
-- [ ] Ver o perfil de outras pessoas reais, com amigos e jogos em comum.
-- [ ] Lista de amigos de verdade (hoje: aliados simulados).
-- [ ] Feedback entre amigos sobre jogo, função e o porquê (hoje: elogios no pós-partida simulado).
+### Conteúdo e integrações
+- [ ] Avaliações de jogos no estilo Letterboxd e clipes de jogadas.
+- [ ] Sincronização de biblioteca com Steam, PlayStation e Xbox; contas Riot, Epic, Discord e Twitch.
 
-## Fase 3: comunicação e tempo real (multiplayer real)
-
-- [ ] Infraestrutura em tempo real.
-- [ ] Status ao vivo: qual jogo a pessoa está jogando e há quanto tempo.
-- [ ] Lobby ao vivo entre amigos.
-- [ ] Chat em tempo real com tradução automática.
-- [ ] Arena, clãs e Feed com outras pessoas reais, sincronizados entre dispositivos.
-
-## Fase 4: conteúdo e avaliações
-
-- [ ] Clipes de jogadas no Feed.
-- [ ] Divisão do conteúdo em Feed, Highlights e conteúdo cômico.
-- [ ] Avaliações de jogos no estilo Letterboxd.
-
-## Fase 5: integrações com plataformas
-
-- [ ] Sincronização de biblioteca com Steam, PlayStation e Xbox.
-- [ ] Contas Riot, Epic, EA, Discord e Twitch.
-
-## Fase 6: internacionalização e suporte inteligente
-
-- [ ] Outros idiomas na plataforma.
-- [ ] IA contextual: recomendações que leem o Passaporte e sugerem o próximo jogo.
-- [ ] Pesos da compatibilidade aprendidos (aprendizado supervisionado) a partir das avaliações pós-partida: hoje os 7 pesos são fixos; com jogadores reais, "Aliado" e "Rival" viram rótulos para ajustar os pesos.
-- [ ] Moderação de texto no Feed com processamento de linguagem natural, sempre com revisão humana.
-- [ ] Chatbot de dúvidas.
+### Inteligência artificial (fora do escopo da Fase 4)
+- [ ] Recomendações que leem o Passaporte e sugerem o próximo jogo.
+- [ ] Pesos da compatibilidade aprendidos a partir das avaliações pós-partida (hoje os 7 pesos são fixos).
+- [ ] Moderação de texto com revisão humana; login de risco; chatbot de dúvidas.

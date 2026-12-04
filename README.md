@@ -4,255 +4,222 @@
 
 Produção: <https://rivaly-social.vercel.app>
 
-A RIVALY reúne num só registro quem a pessoa é como jogadora: plataformas, jogos, horários, funções no time, um perfil comportamental (o **DNA Gamer**), nível, reputação e conquistas. Todo o resto do produto lê ou escreve nesse registro:
+A RIVALY reúne num registro só quem a pessoa é como jogadora (jogos, rank, horários, função no time, estilo e o **DNA Gamer**) e usa esse Passaporte para encontrar parceiros e adversários compatíveis. Toda nota mostra a própria conta: o breakdown da compatibilidade, a chance de vitória, o ganho ou a perda de rating, o motivo de um clã aceitar ou recusar.
 
 ```text
-Biblioteca → preferências → DNA Gamer → compatibilidade → Squads → Arena e Clãs → Feed → XP e conquistas → Passaporte
+Biblioteca → preferências → DNA Gamer → compatibilidade → Squads → Arena e Clãs → XP e conquistas → Passaporte
 ```
 
-Projeto individual do desafio Happy Game (FIAP, Fases 1 a 3). Autor: Guilherme Oliveira Santos, RM576218, 2026.
+**O problema que resolve:** achar gente para jogar ainda é sorte (fila aleatória, grupo lotado, alguém que joga em outro horário ou noutro ritmo). A RIVALY compara jeitos de jogar em sete fatores e explica o resultado.
+
+Projeto individual "Happy Game" (FIAP), Fases 1 a 4. Guilherme Oliveira Santos, RM576218, 2026. As versões anteriores (HTML, CSS, JS e Bootstrap) estão preservadas na tag [`v3.0.0`](https://github.com/gui-dev7/rivaly/tree/v3.0.0).
 
 ---
 
-## O que há de novo na V3
+## Novidades da Fase 4
 
-| Área | O que mudou |
-|---|---|
-| **Início** | O nível do Passaporte vira o elemento dominante da página (HUD): número em fonte pixel, barra de XP segmentada em 20 blocos e um ledger com experiência, Pontuação Gamer, reputação, jogos e medalhas. Substitui a saudação genérica e os seis cards desalinhados. |
-| **Agenda da semana** | Em Squads, a sua agenda é uma **matriz 7 dias × 5 períodos**. A RIVALY soma a sua matriz com a de quem está no squad (marcados, última sessão ou squad salvo), mostra o mapa de calor e o melhor horário. |
-| **Bônus de equilíbrio** | Na Arena, `B(p) = 40 · 4p(1 − p)`: uma parábola com vértice em 50% de chance. Partidas equilibradas rendem até 40 XP a mais; atropelar quem é muito mais fraco não rende extra. Aparece no modal antes de confirmar. |
-| **`js/domain/formulas.js`** | Toda a matemática num módulo puro e testado: funções de 1º grau (passo de XP, ΔR do Elo, pontos de temporada, soma ponderada), de 2º grau (XP acumulado, nível do clã, bônus de equilíbrio), Bhaskara e vértice. |
-| **Estrutura de pastas** | `js/` dividido em `pages/`, `core/`, `domain/` e `ui/`. Regras de negócio sem DOM ficam em `domain/` e rodam nos testes do Node. |
-| **Correções** | Filtro de Squads só fica fixo quando cabe na tela (o botão "Encontrar jogadores" ficava inalcançável em telas baixas); coluna do filtro mais larga entre 1200 e 1399 px; rótulos do DNA Gamer não quebram mais no meio da palavra no celular. |
-| **Testes** | 39 testes de unidade (eram 24): fórmulas, matriz de agenda, Elo, temporada, RNG e validação. |
+A RIVALY foi reconstruída sobre **Next.js (App Router) + React + TypeScript + Tailwind CSS**, com API própria:
 
-Onde cada conteúdo da Fase 3 (estruturas de controle, laços, matrizes, funções de 1º e 2º grau) aparece no código: [`docs/evidencias-fase3.md`](docs/evidencias-fase3.md).
+- **10 rotas** navegáveis e páginas globais de carregamento, erro e 404.
+- **API própria** em Route Handlers: catálogo de jogos vindo da **RAWG** (API externa pública), com reserva num catálogo local, e uma **API simulada** (JSON semeado) para jogadores, clãs, ranking e Squad Finder.
+- Dados consumidos no navegador com **`fetch` + `async/await` + `useEffect`** num hook único e comentado ([`src/hooks/useApi.ts`](src/hooks/useApi.ts)).
+- **Domínio portado** para TypeScript sem mudar nenhuma fórmula, com **teste de paridade** contra a V3.
+- **Segurança**: CSP com nonce, validação com zod em toda rota, limite de requisições, chave da RAWG só no servidor.
 
----
-
-## O que há de novo na V2
-
-| Área | O que mudou |
-|---|---|
-| **Arena** | Duelo, Squad e Clã vs Clã com rating no estilo Elo. Antes de cada partida aparece a chance de vitória e quanto o rating sobe ou cai; depois, a conta do resultado. Temporada semanal, ranking em tabela (jogadores e clãs) e histórico paginado. |
-| **Clãs** | Explorar clãs pela compatibilidade com o seu DNA, entrar, candidatar-se, criar um clã (emblema personalizável: formato do escudo, padrão e cores, com a tag no centro), gerenciar o elenco e acompanhar nível e meta semanal. |
-| **Feed** | Posts de até 280 caracteres, reações (GG, Respeito, Rivalidade), comentários e abas para clã, aliados, rivais e Arena. Junta a atividade do usuário com os posts da comunidade. |
-| **Squads** | Depois da busca, o usuário joga uma **sessão** com 2 a 4 jogadores (escolhidos ou sorteados). No pós-partida marca cada colega como Aliado, Rival ou Neutro. |
-| **Centro de convites** | Sino no topo, com contador: convites de clã, respostas de candidatura e desafios da Arena. |
-| **Bootstrap 5.3** | Infraestrutura visível (grid, navbar, offcanvas, modal, dropdown, formulários, tabela, accordion, paginação) vestida com a identidade preto e amarelo. |
-| **Arquitetura de informação** | Navegação agrupada (Você, Comunidade, Explorar, Conta) a partir de uma fonte única, página **Mapa do site** com busca, `sitemap.xml` e página 404. |
-| **Validação e UX Writing** | `validation.js` com regras reutilizáveis e erro inline; todo o site em PT-BR, com botões que dizem o resultado. |
-| **Segurança** | CSP e cabeçalhos de segurança no `vercel.json`, sem script inline, `?redirect=` restrito ao próprio site, texto do usuário sempre escapado. |
-
----
-
-## Comunidade simulada
-
-A RIVALY **não tem servidor nem outros usuários reais**. Os outros jogadores são 33 perfis semeados (`js/domain/data.js`) e 7 clãs formados por eles. A interface diz isso em toda tela da comunidade (selo "Comunidade simulada", com explicação no tooltip).
-
-Tudo o que esses jogadores "fazem" (aceitar ou recusar uma candidatura, convidar você para um clã, desafiar você na Arena, postar no Feed, ganhar uma partida) sai de um **motor determinístico e explicável** (`js/domain/community.js`):
-
-- **Sem `Math.random()` no domínio.** Os sorteios vêm de `js/core/rng.js` (mulberry32), semeados com o id do usuário, o id da entidade e a **semana ISO**. O mesmo cenário sempre dá o mesmo resultado, e a comunidade muda de uma semana para a outra.
-- **Toda decisão devolve `{ decision, reasons[], score, threshold }`.** A tela mostra os motivos, inclusive o número sorteado, em "Por quê?" e "Ver a conta".
-- **Respostas não são instantâneas.** Candidaturas e convites enviados ganham um intervalo simulado (12 s), persistido; a resposta chega no centro de convites na próxima visita ou quando o temporizador passa por ela.
-
-Exemplo de decisão (candidatura a um clã):
-
-```text
-+ Seu rank (Diamante) cumpre o mínimo (Diamante).
-+ Sua reputação (88) cumpre o mínimo de 85.
-+ Há 5 vagas no clã.
-+ Compatibilidade média com o elenco: 92%.        +92
-+ Você joga Valorant, um dos jogos foco do clã.   +10
-+ Estilo de jogo próximo do clã (Hardcore).        +5
-- Avaliação do líder nesta semana: −3.             −3
-+ Nota final 104; o clã aceita a partir de 65.
-```
-
----
-
-## Fórmulas
-
-### Compatibilidade (7 fatores)
-
-Cada fator vale de 0 a 100 e é multiplicado pelo peso. A soma é a nota.
-
-| Fator | Peso | Como pontua |
-|---|---|---|
-| Jogo | 20% | joga o jogo = 100; gêneros parecidos = 62 ou 48; nada em comum = 15 |
-| Rank | 15% | pela distância na escada (mesmo degrau = 100, um degrau = 85...) |
-| Horário | 15% | pela distância entre faixas de horário |
-| Estilo de jogo | 15% | pela distância entre Casual, Equilibrado, Competitivo e Hardcore |
-| Função | 15% | função complementar = 100; mesma função = 52 |
-| Comunicação | 10% | preferência de voz, multiplicada por 0,6 sem idioma em comum |
-| Reputação | 10% | a reputação do jogador, direto |
-
-A compatibilidade de um **clã** é a média dessa nota entre o usuário e cada membro.
-
-### Arena (estilo Elo)
-
-```text
-expectativa   E  = 1 / (1 + 10^((Rb − Ra) / 400))
-novo rating   R' = R + K × (S − E)        S = 1 vitória, 0 derrota
-K = 40 nas 10 primeiras partidas, 32 depois. Rating inicial: 1000.
-```
-
-O resultado sai de um sorteio determinístico comparado com E (sorteio < E = vitória). Squad usa a média dos ratings do time; Clã vs Clã usa a média dos 3 melhores de cada lado. Tiers: Bronze, Prata (900), Ouro (1100), Platina (1300), Diamante (1500) e Lenda (1700). Temporada = semana ISO; pontos da temporada: vitória 3, derrota 1.
-
-Rating dos jogadores semeados (sempre o mesmo): `700 + 95 × degrau do rank + 5 × (reputação − 60) + 40 × log10(partidas + 1)`.
-
-### Sessão de squad
-
-```text
-poder do jogador = degrau do rank × 10 + reputação × 0,5
-força do squad   = média dos poderes + (compatibilidade média − 60) × 0,3
-adversário       = força do squad + desvio sorteado entre −12 e +12
-chance           = 1 / (1 + e^(−(nós − eles) / 6))
-```
-
-### XP
-
-| Ação | XP |
-|---|---|
-| Passaporte criado / DNA concluído / Passaporte 100% | 100 / 200 / 200 |
-| Jogo adicionado / zerado / avaliado | 50 / 75 / 15 |
-| Busca de squad / parceiro salvo / match acima de 90% | 150 / 60 / 120 |
-| **Sessão de squad** | 120 |
-| **Aliado ou Rival declarado** (uma vez por jogador) | 30 |
-| **Entrar em um clã** (uma vez por clã) / **criar clã** (uma vez) | 150 / 200 |
-| **Vitória na Arena** / **derrota na Arena** | 90 / 35 |
-| **Bônus de equilíbrio** na Arena, `40 · 4p(1 − p)` (vale ganhando ou perdendo) | 0 a 40 |
-| **Post** / **reação** no Feed (até 6 por dia, somados) | 20 / 5 |
-| Conquista desbloqueada | 40 |
-
-Nível: avançar do nível L para L+1 custa `500L + 500` XP (1º grau); o acumulado até o nível L é `250L² + 250L − 500` (2º grau), e o nível sai do XP por Bhaskara. Clã: chegar ao nível N exige `120 × (N − 1)²` XP; a meta semanal é 60 pontos por integrante. Tudo em `js/domain/formulas.js`.
-
-**Reputação** e **Pontuação Gamer** não mudaram na V2 (ver `js/domain/gamification.js`). O rating de Arena é uma métrica separada.
-
-### Conquistas
-
-28 conquistas em cinco raridades (Comum, Incomum, Rara, Épica, Lendária). As 8 novas: Primeira Sessão, Aliado Declarado, Rival Digno, Recruta, Bandeira Erguida, Primeira Vitória na Arena, Lenda da Arena e Voz da Comunidade.
+Onde está cada item do enunciado: [`docs/evidencias-fase4.md`](docs/evidencias-fase4.md).
 
 ---
 
 ## Stack
 
-```text
-HTML5 · CSS3 · JavaScript (ES Modules) · Bootstrap 5.3.8
-```
+| Pacote | Versão |
+|---|---|
+| Next.js (App Router, Turbopack) | 16.5.0 |
+| React / React DOM | 19.3.1 |
+| TypeScript (`strict: true`) | 5.9.3 |
+| Tailwind CSS (`@tailwindcss/turbopack`) | 4.3.5 |
+| zod | 4.6.7 |
+| Vitest | 5.1.2 |
+| ESLint (`eslint-config-next`) | 10.16.0 / 16.5.0 |
 
-- **Bootstrap 5.3.8**, baixado e servido localmente em `vendor/bootstrap/` (`bootstrap.min.css` e `bootstrap.bundle.min.js`), sem CDN. `css/bootstrap-theme.css` liga as variáveis `--bs-*` aos tokens da marca.
-- **Sem React, Tailwind, jQuery ou backend.** Persistência só no navegador, via `js/core/storage.js` (namespace `rivaly:`, schema 2).
-- **Fontes locais**: Chakra Petch e Jersey 10 (`css/fonts.css`).
-- **Imagens externas** permitidas na CSP: capas da Steam CDN e do IGDB (via GameDB), avatares do DiceBear. Emblemas de clã, avatares dos jogadores semeados e fallbacks de capa são gerados no navegador.
-- **Vite** é só ferramenta de desenvolvimento e build (`devDependency`).
+Versões conferidas com `npm view` no início da Fase 4. Duas diferenças em relação ao que se esperava:
+- **TypeScript:** a versão estável mais recente é a 7.0, mas o `create-next-app@16.5.0` fixa a 5.9.3, e ela foi mantida.
+- **Tailwind:** no Next 16.5 ele entra pelo `@tailwindcss/turbopack`, e não pelo `@tailwindcss/postcss`.
+
+Nenhuma biblioteca de UI, nem Bootstrap, nem fonte remota. As fontes (Chakra Petch e Jersey 10) são servidas do próprio site via `next/font/local`.
 
 ---
 
 ## Como rodar localmente
 
-Os ES Modules não carregam por `file://`, então é preciso um servidor.
+Pré-requisito: **Node.js 24** (ver [`.nvmrc`](.nvmrc); funciona a partir do 20.9).
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173 (ou: start.bat / ./start.sh)
-npm run build      # gera dist/ com as 15 páginas
-npm run preview    # serve dist/ com os mesmos cabeçalhos de segurança do vercel.json
-npm test           # testes de unidade do domínio (node:test, sem dependências)
+cp .env.example .env.local   # opcional
+npm run dev                  # http://localhost:3000
 ```
 
-Sem Node, `python -m http.server 5500` na raiz também abre o site, mas as imagens de `public/` (marca e capas locais) só aparecem pelo Vite ou pela Vercel.
+**Sem chave da RAWG, o catálogo local é usado automaticamente**: a RIVALY funciona por completo só com `npm install && npm run dev`. A interface mostra a origem real dos dados ("Dados: RAWG" ou "Catálogo local").
 
-Scripts de manutenção:
+### Chave da RAWG (opcional)
 
-```bash
-npm run sync:chrome    # regrava navbar, offcanvas, barra inferior e rodapé de cada página a partir do SITE_MAP
-npm run docs:sitemap   # regera docs/mapa-do-site.md a partir do SITE_MAP
-```
+1. Crie uma conta em <https://rawg.io/apidocs> e gere uma chave (plano gratuito, uso não comercial).
+2. **Local:** coloque `RAWG_API_KEY=<sua chave>` em `.env.local` (o arquivo fica fora do Git).
+3. **Vercel:** *Settings → Environment Variables → `RAWG_API_KEY`*.
 
----
+A chave é lida só em [`src/server/rawg.ts`](src/server/rawg.ts) (que começa com `import "server-only"`). Nunca use o prefixo `NEXT_PUBLIC_` para ela.
 
-## Conta demo
+> Redes corporativas com inspeção de TLS (proxy/firewall) podem bloquear `api.rawg.io`. Nesse caso o app cai no catálogo local sozinho. Se a rede tiver uma autoridade certificadora própria instalada no sistema, `npm run dev:system-ca` faz o Node confiar nela.
 
-Na tela de login, **"Explorar com a conta demo"** monta em um clique um Passaporte completo: DNA, 14 jogos, squad salvo, o clã [RVLY] liderado pelo usuário, sessões avaliadas (aliados e rivais), histórico de Arena, posts no Feed e uma resposta esperando no centro de convites. Tudo passa pelas funções reais do domínio.
+### Variáveis de ambiente
 
-```text
-e-mail  demo@happygame.local
-senha   demo1234
-```
-
-A conta é local: não há servidor, recuperação de senha nem sincronização entre dispositivos. A senha fica guardada só como hash (SHA-256 com sal fixo), e o aviso aparece na tela de login.
-
----
-
-## Mapa do site
-
-Fonte única: `js/core/site-map.js`. A mesma árvore alimenta a navegação, a página `sitemap.html` e o `docs/mapa-do-site.md`.
-
-```text
-RIVALY
-├── Você ........... Início · Passaporte · Biblioteca · Conquistas
-├── Comunidade ..... Squads · Arena · Clãs · Feed
-├── Explorar ....... Descobrir
-├── Conta .......... Configurações · Mapa do site
-└── Públicas ....... Início público · Entrar ou criar conta · Onboarding
-```
-
-No celular, a barra inferior tem Início, Passaporte, Squads, Arena e **Mais** (abre o menu completo em offcanvas). A página `404.html` explica o erro e oferece o Início e o Mapa do site.
-
----
-
-## Estrutura de pastas
-
-```text
-├── *.html                    15 páginas (inclui arena, clans, feed, sitemap e 404)
-├── vendor/bootstrap/         Bootstrap 5.3.8 local
-├── css/
-│   ├── bootstrap-theme.css   ponte entre os tokens da RIVALY e o Bootstrap
-│   ├── variables.css         todos os tokens (cores, tipografia, espaços)
-│   ├── reset.css · global.css · animations.css · components.css · layout.css
-│   ├── community.css         componentes da comunidade (selo, emblema, cartão do jogador)
-│   └── pages/                um arquivo por página
-├── js/
-│   ├── protocol-check.js     aviso de file:// (script clássico, fora do bundle)
-│   ├── pages/                um controller por página (DOM e eventos)
-│   ├── core/                 storage (a única porta do localStorage), app, auth, rng,
-│   │                         navigation, site-map (fonte única da navegação), validation, demo
-│   ├── domain/               regras sem DOM: formulas (1º/2º grau), availability (matriz),
-│   │                         compatibility, gamification, data, community, arena/clans/feed-store…
-│   └── ui/                   modal, cards, notifications, tour, agenda-ui, arena-ui, clan-ui…
-├── public/                   marca, capturas, capas locais, sitemap.xml, robots.txt
-├── tools/                    sync-chrome.mjs, sitemap-doc.mjs, fetch-assets.mjs
-├── tests/                    testes de unidade do domínio (fórmulas, agenda, Elo, RNG, validação)
-├── docs/                     decisões, mapa do site, evidências de JS, voz e tom, roteiro
-└── vercel.json               cabeçalhos de segurança (CSP)
-```
-
----
-
-## Documentação
-
-| Arquivo | Conteúdo |
+| Variável | Para quê |
 |---|---|
-| `docs/decisoes-v2.md` | Design rationale: decisão, problema na V1, justificativa e implementação |
-| `docs/mapa-do-site.md` | A árvore do site em texto |
-| `docs/evidencias-js.md` | Onde estão DOM, eventos, validação, funções, arrays e cada componente do Bootstrap |
-| `docs/evidencias-fase3.md` | Estruturas de controle, laços, matrizes, funções de 1º e 2º grau e o equivalente em Java |
-| `docs/voz-e-tom.md` | Quadro de voz e tom |
-| `docs/ux-writing-antes-depois.md` | Textos reais da V1 e da V2, com o motivo de cada mudança |
-| `docs/roadmap.md` | O que a V2 entregou e o que continua no futuro |
-| `CHANGELOG.md` | Mudanças da v1.0 até a v3.0 |
+| `RAWG_API_KEY` | Catálogo da RAWG. Vazia = catálogo local. |
+| `ENABLE_FAULT_INJECTION` | `true` liga `?simulate=slow` (atraso de 1,5 s) e `?simulate=error` (502) nas rotas da API, para mostrar os estados de carregamento e de erro. Desligada por padrão. |
+| `NEXT_PUBLIC_PRESENTATION_VIDEO_URL` | Link do vídeo de apresentação (YouTube). Vazia = a seção da home não aparece. |
+
+Exemplo de demonstração de falha: com `ENABLE_FAULT_INJECTION=true`, abra `/jogos?simulate=slow` (skeletons) ou `/jogos?simulate=error` (estado de erro com "Tentar de novo").
+
+### Scripts
+
+| Script | O que faz |
+|---|---|
+| `npm run dev` | Servidor de desenvolvimento |
+| `npm run build` / `npm run start` | Build e servidor de produção |
+| `npm run lint` | ESLint (regras do Next e do React) |
+| `npm run typecheck` | Gera os tipos das rotas e roda `tsc --noEmit` |
+| `npm test` / `npm run test:watch` | Vitest: domínio, paridade com a V3, API e storage |
 
 ---
+
+## Rotas
+
+| Rota | Página |
+|---|---|
+| `/` | Início: herói, cadeia de valor, top 5 do ranking e jogos em alta (da API) |
+| `/jogos` | Catálogo com busca (debounce de 300 ms), gênero, plataforma, ordem e paginação na URL |
+| `/jogos/[slug]` | Detalhe do jogo; "Encontrar squad para este jogo" e quem joga |
+| `/squads` | Squad Finder com breakdown dos 7 fatores em modal |
+| `/arena` | Tabela de pontuação (jogadores e clãs) e duelo com chance de vitória |
+| `/clas` | Clãs com compatibilidade com você |
+| `/clas/[tag]` | Elenco, requisitos, candidatura com motivo (aceite ou recusa) |
+| `/jogadores/[nick]` | Passaporte de um jogador da comunidade simulada |
+| `/perfil` | Meu Passaporte: criar, DNA Gamer, nível, conquistas, biblioteca, exportar e apagar |
+| `/sobre` | O projeto, comunidade simulada, origem dos dados, mapa do site e roteiro |
+
+## API
+
+Contrato: sucesso `{ data, meta }` (`meta.source`: `"rawg" | "local" | "seed"`); erro `{ error: { code, message } }` com 400, 404, 413, 415, 429, 502 ou 500. Toda entrada é validada com zod.
+
+| Endpoint | Exemplo |
+|---|---|
+| `GET /api/games` | `?search=elden&genre=action&platform=pc&sort=popular&page=1&pageSize=12` |
+| `GET /api/games/[slug]` | `/api/games/elden-ring` |
+| `GET /api/players` | `?game=valorant&limit=12` (+ campos de perfil para a compatibilidade) |
+| `GET /api/players/[nick]` | `/api/players/nova?game=valorant&rank=Gold&roles=support` |
+| `GET /api/clans` | `?focus=valorant&policy=open` |
+| `GET /api/clans/[tag]` | `/api/clans/nox` |
+| `GET /api/ranking` | `?tab=players` ou `?tab=clans&game=lol` |
+| `POST /api/squads/match` | corpo JSON: `{ "game": "valorant", "rank": "Diamond", "role": "support", "limit": 8 }` |
+
+```json
+// GET /api/ranking?limit=1
+{ "data": [{ "position": 1, "id": "p22", "name": "Diego", "handle": "diego", "rating": 1546,
+             "tier": { "id": "diamond", "label": "Diamante", "min": 1500 },
+             "points": 25, "wins": 8, "losses": 1, "clanTag": "NOX" }],
+  "meta": { "source": "seed", "total": 1, "week": "2026-W49" } }
+
+// GET /api/games?page=0
+{ "error": { "code": "invalid_input", "message": "Parâmetro \"page\": Use um número a partir de 1." } }
+```
+
+---
+
+## Estrutura
+
+```text
+src/
+  app/            rotas (páginas + api/), layout, loading, error, not-found, globals.css (@theme)
+  components/     layout/ (Navbar, MobileNav, Footer, PageHeader, selos) · ui/ (Button, Badge, Field,
+                  Modal, Tabs, Feedback) · cards/ (Game, Player, Clan, Match) · data/ (RankingTable,
+                  CompatibilityBreakdown, WinChancePanel, Emblem, Avatar, XpBar, GameArt) · sections/ · icons/
+  hooks/          useApi (fetch + async/await + useEffect), useLocalProfile, useDebouncedValue
+  lib/            domain/ (funções puras), validation/schemas.ts (zod), storage.ts, profile.ts, reference.ts
+  server/         rawg.ts, data-source.ts, rate-limit.ts, http.ts (nunca entra no navegador)
+  data/           JSON semeados (jogadores, clãs, catálogo, DNA, conquistas, catálogo local de jogos)
+  config/site.ts  navegação, créditos e vídeo (fonte única)
+  proxy.ts        Content-Security-Policy com nonce
+tests/            Vitest (paridade com a V3, API, storage e perfil)
+docs/             evidências, arquitetura, decisões, roteiro e capturas (docs/screens)
+```
+
+Arquitetura detalhada, com diagrama: [`docs/arquitetura.md`](docs/arquitetura.md). Decisões e alternativas: [`docs/decisoes-fase4.md`](docs/decisoes-fase4.md).
+
+---
+
+## Fórmulas (portadas da V3 sem mudança)
+
+| Conta | Fórmula | Arquivo |
+|---|---|---|
+| Compatibilidade | `total = round(Σ peso × nota / 100)`; pesos: jogo 20, rank 15, horário 15, estilo 15, função 15, comunicação 10, reputação 10 | `lib/domain/compatibility.ts` |
+| XP por nível (1º grau) | `step(L) = 500L + 500` | `lib/domain/xp.ts` |
+| XP acumulado (2º grau) | `total(L) = 250L² + 250L − 500`; nível por Bhaskara, O(1) | `lib/domain/xp.ts` |
+| Chance de vitória (Elo) | `E = 1 / (1 + 10^((Rb − Ra) / 400))` | `lib/domain/elo.ts` |
+| Rating | `ΔR = K × (S − E)`, K = 40 nas 10 primeiras partidas e 32 depois, piso 100 | `lib/domain/elo.ts` |
+| Bônus de equilíbrio (2º grau) | `B(p) = 40 × 4p(1 − p)` | `lib/domain/elo.ts` |
+| Rating semeado | `700 + 95 × degrau do rank + 5 × (reputação − 60) + 40 × log10(partidas + 1)` | `lib/domain/community.ts` |
+
+O resultado de um duelo é determinístico: um número de `rngFor()` (mulberry32 + FNV-1a, semeado com apelido, adversário, nº da partida e semana) é comparado com `E`. Nenhum `Math.random()` no domínio.
+
+---
+
+## Comunidade simulada
+
+Os 33 jogadores e 7 clãs **não são pessoas reais**. Vêm de `src/data` e tudo o que "fazem" sai de regras explícitas e determinísticas (temporada, pontos de clã, decisão de candidatura com motivos). A interface diz isso com o selo "Comunidade simulada" e na página Sobre.
+
+## Origem dos dados
+
+- **Catálogo de jogos:** RAWG, quando há chave; senão, o catálogo local (`src/data/games-fallback.json`, 32 jogos). A tela mostra qual dos dois.
+- **Comunidade:** dados semeados, servidos pela API simulada.
+- **Seu Passaporte:** LocalStorage deste navegador (`rivaly:profile`), validado com zod a cada leitura. Sem conta e sem servidor.
+
+---
+
+## Segurança
+
+**Aplicado**
+- **CSP com nonce** por requisição (`src/proxy.ts`):
+  - `default-src 'self'`; `connect-src 'self'` (o navegador só fala com a própria API);
+  - `img-src` com a própria origem, `data:`, `blob:` e `media.rawg.io`;
+  - `frame-ancestors 'none'`, `object-src 'none'`; `unsafe-eval` só em desenvolvimento.
+- Outros cabeçalhos (`next.config.ts`): `nosniff`, `Referrer-Policy`, `Permissions-Policy` restritiva, `X-Frame-Options: DENY`, COOP, HSTS e `poweredByHeader: false`.
+- **Validação com zod** em toda rota, com allowlists e limites; erros 400 em português e sem stack trace. O corpo do POST precisa ser JSON e tem limite de 4 KB.
+- **Chave da RAWG** só no servidor. Não aparece em log nem em URL logada, e a resposta da RAWG vira DTO próprio, validado.
+- **Limite de requisições** por IP (40 por minuto) nas rotas que chamam a RAWG, com resposta 429 e `Retry-After`.
+- **Sem injeção de HTML**: tudo é renderizado via JSX. O texto digitado é validado (tamanho, `trim`, sem `<` e `>`).
+- **LocalStorage** acessado só por `src/lib/storage.ts`, com namespace, versão de schema e reserva segura para dado corrompido.
+
+**Continua como risco**
+- O limite de requisições fica em memória. Na Vercel ele vale por instância e zera quando a instância reinicia; o próximo passo é um store compartilhado (ex.: Upstash Redis).
+- O perfil é local: quem tem o aparelho nas mãos pode ler e editar. A comunidade é simulada.
+- `style-src-attr 'unsafe-inline'` é liberado para larguras de barras (`style="width:…"`). Só atributos; `<style>` e scripts seguem com nonce.
+- Toda página é renderizada por requisição (exigência do nonce), sem cache de CDN para o HTML.
+- O plano gratuito da RAWG tem cota mensal: o cache de dados de 1 h reduz, mas não elimina, o consumo.
 
 ## Fora do escopo
 
-Backend, contas e jogadores reais, chat em tempo real, multiplayer real, sincronização entre dispositivos, notificações push, pagamentos, integrações reais com Steam, PSN ou Xbox e IA de recomendação. O que depende disso está em `docs/roadmap.md` e aparece na landing como roteiro, nunca como botão.
+Backend com banco de dados, contas e login reais, jogadores reais, Feed, chat, notificações, pagamentos, integrações com Steam/PSN/Xbox e qualquer recurso de IA. Ver [`docs/roadmap.md`](docs/roadmap.md).
 
----
+## Gerar o ZIP de entrega
+
+```bash
+git archive --format=zip -o rivaly-fase4.zip HEAD
+```
+
+O ZIP sai sem `node_modules`, `.next` e `.env*`. Descompacte e rode `npm install && npm run build && npm run start`.
 
 ## Créditos
 
-RIVALY · Guilherme Oliveira Santos · RM576218 · FIAP 2026.
-
-Títulos de jogos usados como conteúdo demonstrativo; as artes pertencem aos seus detentores. Avatares por [DiceBear](https://dicebear.com). Base de jogos aberta [LizardByte GameDB](https://github.com/LizardByte/GameDB). Bootstrap sob licença MIT (`vendor/bootstrap/LICENSE`).
+RIVALY · Guilherme Oliveira Santos · RM576218 · FIAP 2026. Dados de jogos: [RAWG](https://rawg.io). Títulos e artes de jogos pertencem aos seus detentores.

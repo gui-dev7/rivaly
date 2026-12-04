@@ -2,6 +2,45 @@
 
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [4.0.0] — 2026-12-04
+
+A Fase 4 reconstrói a RIVALY sobre Next.js, React, TypeScript e Tailwind CSS, com API própria. Produto, identidade visual e lógica de domínio foram **portados**, não reinventados; a versão anterior está preservada na tag `v3.0.0`.
+
+### Adicionado
+
+- Next.js 16.5 (App Router, Turbopack), React 19.3, TypeScript 5.9 em modo `strict` e Tailwind CSS 4.3. Tokens da marca no `@theme`; Chakra Petch e Jersey 10 locais via `next/font/local`.
+- 10 rotas: Início, Jogos, Detalhe do jogo, Squads, Arena, Clãs, Detalhe do clã, Jogador, Meu Passaporte e Sobre. Também `loading`, `error` e `not-found`.
+- API própria (Route Handlers): `/api/games`, `/api/games/[slug]`, `/api/players`, `/api/players/[nick]`, `/api/clans`, `/api/clans/[tag]`, `/api/ranking` e `POST /api/squads/match`. O contrato é `{ data, meta }` / `{ error }`, toda entrada é validada com zod e a injeção de falhas (`?simulate=slow|error`) fica atrás de `ENABLE_FAULT_INJECTION`.
+- Catálogo da RAWG (chave só no servidor, cache de 1 h, DTOs próprios) com reserva num catálogo local de 32 jogos; a interface mostra a origem real dos dados.
+- `useApi`: `fetch` + `async/await` + `useEffect` com `AbortController`, estados explícitos e `retry()`.
+- Domínio em TypeScript (`src/lib/domain`): compatibilidade de 7 fatores, XP com Bhaskara, Elo, RNG determinístico, comunidade, emblema, DNA Gamer e conquistas.
+- Squad Finder com o breakdown em modal; tabela de pontuação (jogadores e clãs) e duelo com chance de vitória; candidatura a clã com motivos; Passaporte com DNA, nível, conquistas, biblioteca, exportação em JSON e apagar dados.
+- Segurança:
+  - CSP com nonce (`src/proxy.ts`), HSTS, `Permissions-Policy`, `X-Frame-Options` e `poweredByHeader: false`;
+  - limite de requisições por IP nas rotas da RAWG;
+  - LocalStorage só via `storage.ts`, com namespace, versão e zod.
+- Avatares gerados no próprio site.
+- Vitest com 32 testes: paridade com a V3 (valores congelados após comparar com o código antigo), as 8 rotas e storage/perfil.
+- Documentação: `docs/evidencias-fase4.md`, `docs/arquitetura.md`, `docs/decisoes-fase4.md` e capturas em `docs/screens/`.
+
+### Alterado
+
+- Navegação passa a ter `src/config/site.ts` como fonte única (Navbar, barra inferior do celular, rodapé e mapa do site).
+- Ícones da V3 convertidos em componentes JSX; o símbolo `><` virou componente.
+- Perfil local reescrito (`rivaly:profile`, schema 4). Os dados da V3 no navegador não são migrados.
+- `docs/roadmap.md` atualizado com o que a Fase 4 entregou.
+
+### Removido
+
+- Base antiga (preservada na tag `v3.0.0`):
+  - os 15 HTMLs, `css/`, `js/`, `vendor/bootstrap/`;
+  - `vite.config.js`, `vercel.json` e `.vercelignore`;
+  - `start.sh` e `start.bat`, `tools/` (sync-chrome, sitemap-doc, fetch-assets);
+  - os testes `node:test`, `public/robots.txt` e `public/sitemap.xml` (agora `src/app/robots.ts` e `sitemap.ts`).
+- Variações de tema da marca e capturas da landing antiga em `public/assets/`.
+- `docs/evidencias-js.md` e `docs/mapa-do-site.md` (descreviam a base antiga).
+- Fora do escopo da Fase 4 (ver o roteiro): Feed, sessões de squad, Agenda 7 × 5, Clã vs Clã, criação de clã, tour guiado e temas.
+
 ## [3.0.0] — 2026-11-04
 
 A V3 organiza o código, junta a matemática do produto num módulo testado, traz a primeira matriz do projeto (Agenda da semana) e redesenha o Início em torno do nível do Passaporte.
