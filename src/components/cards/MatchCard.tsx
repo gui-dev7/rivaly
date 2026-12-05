@@ -32,22 +32,29 @@ export function MatchCard({
           {String(position).padStart(2, "0")}
         </span>
         <Avatar name={player.nickname} size={52} />
+        {/* Nome e selo ficam na coluna flexível; a nota ocupa só a largura do número.
+            Assim, em 360 px, o apelido aparece inteiro em vez de "Ais…". */}
         <div className="min-w-0 flex-1">
-          <h3 className="truncate text-lg font-bold">
+          <h3 className="text-lg leading-tight font-bold break-words">
             <Link href={`/jogadores/${player.handle}`} className="hover:text-primary">
               {player.nickname}
             </Link>
           </h3>
-          <p className="text-sm text-muted">
+          <p className="mt-0.5 text-sm text-muted">
             {rankLabel(player.rank)} · {player.roles.map(roleLabel).join(", ")}
           </p>
-        </div>
-        <div className="text-right">
-          <p className={cx("display text-5xl leading-none tabular", result.total >= 75 ? "text-primary" : "text-bone")}>{result.total}</p>
-          <Badge tone={TIER_TONE[result.tier.id]} className="mt-1">
+          <Badge tone={TIER_TONE[result.tier.id]} className="mt-2">
             {result.tier.label}
           </Badge>
         </div>
+        <p
+          className={cx(
+            "display shrink-0 text-4xl leading-none tabular sm:text-5xl",
+            result.total >= 75 ? "text-primary" : "text-bone",
+          )}
+        >
+          {result.total}
+        </p>
       </div>
       <Meter value={result.total} tone={tone} label={`Compatibilidade com ${player.nickname}: ${result.total} de 100`} />
       <ul className="flex flex-col gap-1 text-sm">

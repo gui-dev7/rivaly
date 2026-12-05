@@ -41,6 +41,10 @@ A Fase 4 reconstrói a RIVALY sobre Next.js, React, TypeScript e Tailwind CSS, c
 - `docs/evidencias-js.md` e `docs/mapa-do-site.md` (descreviam a base antiga).
 - Fora do escopo da Fase 4 (ver o roteiro): Feed, sessões de squad, Agenda 7 × 5, Clã vs Clã, criação de clã, tour guiado e temas.
 
+### Corrigido
+
+- Squads em 360 px: o apelido do jogador era cortado ("Ais…", "Br…"). O selo de compatibilidade passou para baixo do nome e a nota ocupa só a largura do número; o mesmo ajuste vale para o card de jogador. Capturas de Squads atualizadas.
+
 ## [3.0.0] — 2026-11-04
 
 A V3 organiza o código, junta a matemática do produto num módulo testado, traz a primeira matriz do projeto (Agenda da semana) e redesenha o Início em torno do nível do Passaporte.

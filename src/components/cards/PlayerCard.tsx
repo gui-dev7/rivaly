@@ -14,7 +14,7 @@ export function PlayerCard({ player, actions }: { player: PlayerSummary; actions
       <div className="flex items-start gap-3">
         <Avatar name={player.nickname} size={52} />
         <div className="min-w-0 flex-1">
-          <h3 className="truncate text-lg font-bold">
+          <h3 className="text-lg leading-tight font-bold break-words">
             <Link href={`/jogadores/${player.handle}`} className="hover:text-primary">
               {player.nickname}
             </Link>
@@ -24,7 +24,7 @@ export function PlayerCard({ player, actions }: { player: PlayerSummary; actions
             {rankLabel(player.rank)} · {playstyleLabel(player.playstyle)}
           </p>
         </div>
-        <div className="text-right">
+        <div className="shrink-0 text-right">
           <p className="display text-3xl leading-none text-bone tabular">{player.rating}</p>
           <p className="text-[0.6875rem] uppercase tracking-wider text-muted">{player.tier.label}</p>
         </div>
