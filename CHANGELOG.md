@@ -34,7 +34,7 @@ A Fase 4 reconstrói a RIVALY sobre Next.js, React, TypeScript e Tailwind CSS, c
 
 - Base antiga (preservada na tag `v3.0.0`):
   - os 15 HTMLs, `css/`, `js/`, `vendor/bootstrap/`;
-  - `vite.config.js`, `vercel.json` e `.vercelignore`;
+  - `vite.config.js`, o `vercel.json` antigo (headers da V3) e `.vercelignore`;
   - `start.sh` e `start.bat`, `tools/` (sync-chrome, sitemap-doc, fetch-assets);
   - os testes `node:test`, `public/robots.txt` e `public/sitemap.xml` (agora `src/app/robots.ts` e `sitemap.ts`).
 - Variações de tema da marca e capturas da landing antiga em `public/assets/`.
@@ -44,6 +44,7 @@ A Fase 4 reconstrói a RIVALY sobre Next.js, React, TypeScript e Tailwind CSS, c
 ### Corrigido
 
 - Squads em 360 px: o apelido do jogador era cortado ("Ais…", "Br…"). O selo de compatibilidade passou para baixo do nome e a nota ocupa só a largura do número; o mesmo ajuste vale para o card de jogador. Capturas de Squads atualizadas.
+- Deploy na Vercel: o projeto ainda usava o preset Vite e procurava a pasta `dist` depois do build. Um `vercel.json` mínimo com `"framework": "nextjs"` fixa o preset no próprio repositório, sem depender da configuração do painel.
 
 ## [3.0.0] — 2026-11-04
 
